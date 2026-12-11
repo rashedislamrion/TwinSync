@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TwinSync</string>
+    <string name="subtitle_bridge">Pocket-to-hand device bridge</string>
+    <string name="status_core">TWINSYNC P2P CORE</string>
+    <string name="role_controller">Control Pocket Device</string>
+    <string name="role_host">Pocket Host Standby</string>
+
+    <string name="label_linked_device">LINKED DEVICE</string>
+    <string name="badge_encrypted">ENCRYPTED</string>
+    <string name="label_stream_state">STREAM STATE</string>
+    <string name="state_standby">STANDBY</string>
+    <string name="state_requesting">REQUESTING</string>
+    <string name="state_live">LIVE</string>
+    <string name="state_sharing">SHARING</string>
+    <string name="state_armed">ARMED</string>
+    <string name="state_error">ERROR</string>
+    <string name="title_screen_mirroring">Screen Mirroring</string>
+    <string name="desc_stream_standby">Screen stream is idle to save battery and conserve memory bandwidth.</string>
+    <string name="desc_stream_host_standby">Idle until paired controller requests screen share. Zero encoder or socket overhead.</string>
+    <string name="desc_stream_requesting">Waiting for host approval...</string>
+    <string name="desc_stream_live">Encrypted local H.264 screen stream is active over Wi-Fi UDP.</string>
+    <string name="btn_start_share">Start Screen Share</string>
+    <string name="btn_waiting_host">Waiting for Host...</string>
+    <string name="btn_open_mirror">Open Mirror View</string>
+    <string name="btn_close_share">Close Share</string>
+    <string name="btn_cancel_request">Cancel Request</string>
+    <string name="btn_stop_sharing">Stop Sharing</string>
+    <string name="btn_disarm">Disarm Capture</string>
+    <string name="keep_armed_title">Keep armed</string>
+    <string name="keep_armed_subtitle">Capture indicator stays visible while armed</string>
+    <string name="toggle_off">OFF</string>
+    <string name="toggle_on">ON</string>
+    <string name="mirror_reconnecting">Reconnecting...</string>
+
+    <string name="label_audio_route">AUDIO ROUTE</string>
+    <string name="audio_on">ON</string>
+    <string name="audio_muted">MUTED</string>
+    <string name="audio_passthrough">Pass-through</string>
+    <string name="audio_silenced">Audio muted</string>
+    <string name="label_profile">PROFILE</string>
+
+    <string name="section_recent_alerts">Recent Pocket Alerts</string>
+    <string name="action_clear">CLEAR</string>
+    <string name="alerts_empty">NO PENDING POCKET ALERTS</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_scan_qr">Scan QR Code</string>
+    <string name="cd_diagnostics">Open Diagnostics and Permissions</string>
+    <string name="cd_back">Navigate Back</string>
+    <string name="cd_home">Remote Home</string>
+    <string name="cd_recents">Remote Recents</string>
+    <string name="cd_toggle_audio">Toggle Audio</string>
+    <string name="cd_close_mirror">Close Mirror</string>
+    <string name="cd_hud_info">Mirror Telemetry Info</string>
+    <string name="cd_hud_toggle">Expand or Collapse Controls</string>
+    <string name="cd_show_telemetry">Show Telemetry Strip</string>
+
+    <!-- Mirror HUD -->
+    <string name="mirror_info_title">Mirror Telemetry</string>
+    <string name="label_host_status">POCKET HOST STATUS</string>
+    <string name="host_status_locked">Screen Locked in Pocket</string>
+    <string name="status_online">ONLINE</string>
+    <string name="label_clipboard_sync">CLIPBOARD SYNC</string>
+    <string name="clipboard_sync_value">Two-way Instant</string>
+    <string name="label_audio_buffer">AUDIO BUFFER</string>
+    <string name="audio_buffer_value">24ms Opus Stream</string>
+    <string name="label_last_touch">TOUCH PASSTHROUGH</string>
+    <string name="touch_idle">Awaiting touch input</string>
+
+    <!-- Diagnostics Sheet -->
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_subtitle">Go-Edition &amp; RAM Optimization</string>
+    <string name="diag_hw_profile">HARDWARE PROFILE</string>
+    <string name="diag_ram_budget">2GB RAM BUDGET</string>
+    <string name="diag_low_mem_title">Low-Memory Protocol</string>
+    <string name="diag_low_mem_desc">Android Go background execution limits enforce zero-overdraw rendering and headless notification polling to stay within the 48MB heap constraint.</string>
+    <string name="diag_heap_label">HEAP ALLOCATION:</string>
+    <string name="badge_granted">GRANTED</string>
+    <string name="badge_action_needed">ACTION NEEDED</string>
+
+    <string name="perm_wifi_title">Wi-Fi P2P Direct</string>
+    <string name="perm_wifi_sub">SOCKET CHANNEL</string>
+    <string name="perm_wifi_desc">Direct socket binding on peer discovery channel.</string>
+    <string name="perm_wifi_footer">PORT: 8988 • ZERO INTERNET REQ</string>
+    <string name="perm_wifi_ready">READY</string>
+    <string name="perm_wifi_btn">Grant Nearby Wi-Fi Access</string>
+
+    <string name="perm_notif_title">Notification Listener</string>
+    <string name="perm_notif_sub">SYSTEM INTERCEPT</string>
+    <string name="perm_notif_desc">Intercepts status bar alerts without polling disk.</string>
+    <string name="perm_notif_footer">BUFFER: 15 SLOTS (NO DISK IO)</string>
+    <string name="perm_notif_ready">ACTIVE</string>
+    <string name="perm_notif_btn">Open Notification Settings</string>
+
+    <string name="perm_post_notif_title">Alert Notifications</string>
+    <string name="perm_post_notif_sub">POST_NOTIFICATIONS</string>
+    <string name="perm_post_notif_desc">Displays link status and heads-up pocket alerts on this controller phone.</string>
+    <string name="perm_post_notif_footer">HEADS-UP • SILENT STATUS CHANNEL</string>
+    <string name="perm_post_notif_ready">ALLOWED</string>
+    <string name="perm_post_notif_btn">Allow Notifications</string>
+
+    <string name="notif_rationale_title">Allow Notifications</string>
+    <string name="notif_rationale_msg">TwinSync uses a silent status notification to keep the local link alive and high-priority heads-up alerts for forwarded pocket messages. If denied, the link still works without heads-up alerts.</string>
+    <string name="notif_rationale_allow">Allow</string>
+    <string name="notif_rationale_skip">Not Now</string>
+
+    <string name="host_alerts_forwarding">FORWARDING</string>
+    <string name="host_alerts_paused">PAUSED (NO LINK)</string>
+
+    <string name="privacy_hide_title">Hide message text on this phone</string>
+    <string name="privacy_hide_sub">CONTROLLER HEADS-UP PRIVACY</string>
+    <string name="privacy_hide_desc">When ON, heads-up alerts show "New message" instead of forwarded body text.</string>
+    <string name="privacy_hide_btn_on">Showing "New message" (Tap to Disable)</string>
+    <string name="privacy_hide_btn_off">Showing Full Text (Tap to Hide)</string>
+
+    <string name="perm_a11y_title">Accessibility Touch</string>
+    <string name="perm_a11y_sub_ok">INPUT BRIDGE READY</string>
+    <string name="perm_a11y_sub_needed">INPUT BRIDGE DETACHED</string>
+    <string name="perm_a11y_desc">Required to forward taps, swipes and Back/Home to the pocket host phone.</string>
+    <string name="perm_a11y_footer">GESTURE INJECTION • LOCAL ONLY</string>
+    <string name="perm_a11y_ready">BOUND</string>
+    <string name="perm_a11y_btn">Open Accessibility Settings</string>
+
+    <string name="perm_battery_title">Battery Exemption</string>
+    <string name="perm_battery_sub">DOZE BYPASS</string>
+    <string name="perm_battery_desc">Ignores aggressive Android Go background doze killer.</string>
+    <string name="perm_battery_footer">WAKELOCK: LOW-POWER P2P</string>
+    <string name="perm_battery_ready">WHITELISTED</string>
+    <string name="perm_battery_btn">Allow Unmetered Background</string>
+
+    <string name="restricted_help_text">Restricted setting? Open App Info &gt; menu &gt; Allow restricted settings</string>
+    <string name="btn_open_app_info">Open App Info</string>
+    <string name="adb_restricted_cmd">adb shell appops set com.example.twinsync ACCESS_RESTRICTED_SETTINGS allow</string>
+    <string name="adb_notif_cmd">adb shell cmd notification allow_listener com.example.twinsync/com.example.twinsync.service.PocketNotificationListener</string>
+    <string name="adb_copy_hint">TAP TO COPY ADB COMMAND</string>
+    <string name="toast_adb_copied">ADB command copied to clipboard</string>
+    <string name="btn_return_dashboard">Return to Dashboard</string>
+
+    <!-- Link Engine & Pairing Dialog -->
+    <string name="pair_eyebrow_connect">LOCAL LINK PAIRING</string>
+    <string name="pair_title_connect">Connect to Pocket Host</string>
+    <string name="pair_eyebrow_host">POCKET HOST STANDBY</string>
+    <string name="pair_title_host">Pairing Mode</string>
+    <string name="pair_eyebrow_sas">NUMERIC COMPARISON</string>
+    <string name="pair_title_sas">Verify 6-Digit Code</string>
+    <string name="pair_sas_desc">Confirm this 6-digit code matches the other phone before accepting the encrypted link.</string>
+    <string name="pair_sas_waiting">CONFIRMED • WAITING FOR PEER</string>
+    <string name="pair_btn_match">Match</string>
+    <string name="pair_btn_no_match">Do not match</string>
+    <string name="pair_host_desc">Open Pairing Mode for 120 seconds to accept one new Controller device on your local Wi-Fi network.</string>
+    <string name="pair_host_address_label">HOST ADDRESS (TAP TO COPY)</string>
+    <string name="pair_host_closed">PAIRING MODE CLOSED</string>
+    <string name="pair_btn_open_mode">Open Pairing Mode (120s)</string>
+    <string name="pair_btn_close_mode">Close Pairing Mode</string>
+    <string name="pair_btn_locked">Pairing Temporarily Locked</string>
+    <string name="pair_ctrl_desc">Select a discovered host on Wi-Fi LAN or enter the host IP:port directly (hotspot fallback).</string>
+    <string name="pair_discovered_label">DISCOVERED HOSTS</string>
+    <string name="pair_manual_label">MANUAL IP:PORT</string>
+    <string name="pair_manual_hint">192.168.43.1:45873</string>
+    <string name="pair_btn_connect">Connect</string>
+    <string name="pair_btn_pair_new">Pair New Device</string>
+    <string name="toast_endpoint_copied">Host IP:port copied to clipboard</string>
+    <string name="toast_invalid_address">Enter a valid IP or IP:port</string>
+    <string name="toast_pairing_locked">Pairing temporarily locked after failed attempts</string>
+
+    <string name="device_none_linked">No Linked Device</string>
+    <string name="device_host_standby">Pocket Host Standby</string>
+    <string name="status_idle">IDLE • TAP PAIR ICON TO CONNECT</string>
+    <string name="status_searching">SEARCHING ON WI-FI LAN</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_pairing">PAIRING IN PROGRESS</string>
+    <string name="status_authenticating">AUTHENTICATING</string>
+    <string name="action_forget">FORGET</string>
+    <string name="action_swap_roles">SWAP ROLES</string>
+    <string name="role_conflict_title">SAME ROLE ON BOTH PHONES</string>
+    <string name="role_conflict_both_controller">The other phone is also set as Controller. One phone must be Host.</string>
+    <string name="role_conflict_both_host">The other phone is also set as Host. One phone must be Controller.</string>
+    <string name="role_conflict_btn_switch_host">Switch to Host &amp; retry</string>
+    <string name="role_conflict_btn_switch_ctrl">Switch to Controller &amp; retry</string>
+    <string name="host_fix_battery_msg">Battery optimization is restricting Host background stability.</string>
+    <string name="host_fix_notif_msg">Enable notifications so Host standby &amp; consent alerts arrive reliably.</string>
+    <string name="action_fix">Fix</string>
+    <string name="pair_btn_scan_subnet">Find phone on network</string>
+    <string name="pair_subnet_scanning">SCANNING LOCAL WI-FI (/24)...</string>
+    <string name="mirror_weak_signal">WEAK SIGNAL</string>
+    <string name="mirror_audio_silent">SILENT (5s)</string>
+    <string name="mirror_audio_needs_mic">HOST NEEDS MICROPHONE PERMISSION</string>
+    <string name="mirror_audio_no_codec">NO AUDIO CODEC</string>
+    <string name="mirror_audio_blocked">APP BLOCKED AUDIO</string>
+    <string name="mirror_audio_error">AUDIO ERROR</string>
+    <string name="forget_dialog_title">Forget Paired Device?</string>
+    <string name="forget_dialog_msg">Removes the stored AES-256 pairing key for %1$s. You will need to pair again to reconnect.</string>
+    <string name="forget_confirm">Forget</string>
+    <string name="forget_cancel">Cancel</string>
+
+    <!-- Advanced Wi-Fi Direct in Diagnostics -->
+    <string name="adv_p2p_title">Advanced: Wi-Fi Direct</string>
+    <string name="adv_p2p_sub">OPTIONAL P2P TRANSPORT</string>
+    <string name="adv_p2p_warning">May disconnect Wi-Fi on some phones. Default Wi-Fi LAN / hotspot transport keeps internet active.</string>
+    <string name="adv_p2p_badge_off">OFF</string>
+    <string name="adv_p2p_badge_on">ACTIVE</string>
+    <string name="adv_p2p_btn_enable">Switch to Wi-Fi Direct</string>
+    <string name="adv_p2p_btn_disable">Return to Default Wi-Fi LAN</string>
+
+    <!-- Prompt 5: Remote Touch & Audio additions -->
+    <string name="accessibility_service_label">TwinSync Remote Control</string>
+    <string name="accessibility_service_description">Enables remote touch passthrough and text input when connected to your paired controller device over local Wi-Fi.</string>
+    <string name="remote_control_title">Remote control</string>
+    <string name="remote_control_subtitle">ALLOW TOUCH AND GESTURE PASSTHROUGH</string>
+    <string name="remote_control_on">ON</string>
+    <string name="remote_control_view_only">VIEW ONLY</string>
+    <string name="touch_mode_title">Touch mode</string>
+    <string name="touch_mode_subtitle">LIVE STREAM / SAFE COMPAT</string>
+    <string name="touch_mode_live">LIVE</string>
+    <string name="touch_mode_safe">SAFE</string>
+    <string name="audio_capture_title">Audio capture</string>
+    <string name="audio_capture_subtitle">DEVICE PLAYBACK CAPTURE (RECORD_AUDIO)</string>
+    <string name="press_back_again_to_close">Press back again to close</string>
+    <string name="type_dialog_title">Send Text to Pocket Device</string>
+    <string name="type_dialog_hint">Type text or paste here...</string>
+    <string name="type_btn_send">Send</string>
+    <string name="type_btn_backspace">Backspace</string>
+    <string name="type_btn_clear">Clear</string>
+    <string name="btn_quick_settings">Quick Settings</string>
+    <string name="btn_notifications">Notifications</string>
+    <string name="btn_lock_screen">Lock Screen</string>
+    <string name="btn_type">Type</string>
+    <string name="view_only_banner">VIEW ONLY</string>
+    <string name="host_a11y_off_banner">HOST ACCESSIBILITY OFF</string>
+    <string name="pair_host_qr_hint">SCAN QR ON CONTROLLER TO AUTO-CONFIRM</string>
+    <string name="pair_btn_scan_qr">SCAN QR CODE</string>
+    <string name="pair_btn_paste">PASTE</string>
+    <string name="pair_recent_label">RECENT HOSTS</string>
+    <string name="qr_scan_title">Scan Host QR</string>
+    <string name="qr_scan_hint">Align the Host QR inside the square</string>
+    <string name="toast_camera_permission_needed">Camera permission is required to scan QR codes</string>
+    <string name="toast_qr_invalid">Not a valid TwinSync pairing QR code</string>
+    <string name="pair_btn_no_wifi">NO WI-FI? USE PHONE HOTSPOT</string>
+    <string name="pair_hotspot_host_steps">1. Turn ON Mobile Hotspot on this phone.\n2. Join it from your other phone\'s Wi-Fi.\n3. Open Pairing Mode and scan the QR code.</string>
+    <string name="pair_hotspot_ctrl_steps">1. Turn ON Mobile Hotspot on the Host phone.\n2. Connect this phone to the Host\'s Hotspot Wi-Fi.\n3. Tap Scan QR or Use Hotspot Gateway below.</string>
+    <string name="pair_hotspot_open_settings">OPEN HOTSPOT SETTINGS</string>
+    <string name="pair_wifi_open_settings">OPEN WI-FI SETTINGS</string>
+    <string name="btn_copy_session_report">SESSION REPORT • COPY</string>
+    <string name="toast_session_report_copied">Session report copied to clipboard</string>
+    <string name="pair_tab_show_qr">Show My QR</string>
+    <string name="pair_tab_scan_ip">Scan / IP</string>
+    <string name="first_run_guide_steps">1. Select role: Host (pocket) or Controller (hand)\n2. Both phones must be on the same Wi-Fi OR one phone running Hotspot\n3. Tap the QR button -&gt; Show My QR on one phone, then Scan QR on the other (or type IP:port)\n4. QR connects automatically; manual IP verifies a 6-digit code</string>
+</resources>

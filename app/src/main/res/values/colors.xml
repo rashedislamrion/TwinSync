@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Tactile Hardware Bridge Palette -->
+    <color name="bg_canvas">#F4F4F6</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="border_subtle">#E4E4E7</color>
+    <color name="segmented_bg">#EBEBEF</color>
+    <color name="text_primary">#18181B</color>
+    <color name="text_secondary">#71717A</color>
+    <color name="text_disabled">#A1A1AA</color>
+    <color name="btn_primary_bg">#18181B</color>
+    <color name="btn_primary_pressed">#27272A</color>
+    <color name="accent_signal">#FF5722</color>
+    <color name="accent_signal_pressed">#E04A1A</color>
+    <color name="accent_signal_tint">#FDEEE8</color>
+    <color name="status_secure">#16A34A</color>
+    <color name="status_secure_tint">#E3F4E9</color>
+
+    <!-- HUD & Surface Solid Colors (no alpha gradients) -->
+    <color name="hud_surface">#18181B</color>
+    <color name="hud_btn_bg">#27272A</color>
+    <color name="hud_divider">#3F3F46</color>
+    <color name="white">#FFFFFF</color>
+</resources>

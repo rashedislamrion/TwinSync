@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mirrorRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hud_surface"
+    tools:context=".ui.MirrorActivity">
+
+    <!-- Full-size Aspect-Fit Mirror Video Layer (never cropped, never stretched) -->
+    <com.example.twinsync.ui.AspectFitFrame
+        android:id="@+id/aspectFitFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/hud_surface">
+
+        <SurfaceView
+            android:id="@+id/mirrorSurface"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.example.twinsync.ui.TouchRingOverlayView
+            android:id="@+id/touchRingOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.example.twinsync.ui.AspectFitFrame>
+
+    <!-- Non-overlapping Top Banner Stack (View-Only / Weak Signal / Audio State) -->
+    <LinearLayout
+        android:id="@+id/topBannerStack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="54dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvViewOnlyBanner"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_mono"
+            android:paddingStart="10dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="3dp"
+            android:text="@string/view_only_banner"
+            android:textColor="@color/accent_signal"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvMirrorWeakSignal"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_badge_action"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="4dp"
+            android:text="@string/mirror_weak_signal"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvMirrorAudioStatus"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_badge_mono"
+            android:paddingStart="10dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="3dp"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Thin Top Telemetry Strip (auto-hides after 3s; GONE when hidden so never blocks gestures) -->
+    <LinearLayout
+        android:id="@+id/telemetryStrip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_bento_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="8dp">
+
+        <View
+            android:id="@+id/dotMirrorLive"
+            android:layout_width="7dp"
+            android:layout_height="7dp"
+            android:background="@drawable/bg_dot_orange" />
+
+        <TextView
+            android:id="@+id/tvMirrorDevice"
+            style="@style/TextMonoSm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:letterSpacing="0.01"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            tools:text="POCKET MIRROR: TECNO POP 6 PRO" />
+
+        <TextView
+            android:id="@+id/tvMirrorLatency"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_secure"
+            android:letterSpacing="0.02"
+            android:paddingStart="5dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="5dp"
+            android:paddingBottom="2dp"
+            android:textColor="@color/status_secure"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            tools:text="14MS" />
+
+        <TextView
+            android:id="@+id/tvMirrorProfile"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:letterSpacing="0.01"
+            android:maxLines="1"
+            android:textSize="9.5sp"
+            tools:text="540P 25FPS" />
+
+        <TextView
+            android:id="@+id/tvMirrorCipher"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:background="@drawable/bg_badge_mono"
+            android:letterSpacing="0.02"
+            android:paddingStart="5dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="5dp"
+            android:paddingBottom="2dp"
+            android:textColor="@color/text_primary"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            tools:text="AES-256" />
+
+        <TextView
+            android:id="@+id/tvMirrorSwEncoder"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:background="@drawable/bg_badge_action"
+            android:letterSpacing="0.02"
+            android:paddingStart="5dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="5dp"
+            android:paddingBottom="2dp"
+            android:text="SW"
+            android:textColor="@color/white"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <!-- Subtle Top Edge Handle (shown only when telemetry strip is hidden) -->
+    <FrameLayout
+        android:id="@+id/telemetryHandle"
+        android:layout_width="64dp"
+        android:layout_height="22dp"
+        android:layout_gravity="top|center_horizontal"
+        android:clickable="true"
+        android:contentDescription="@string/cd_show_telemetry"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <View
+            android:layout_width="36dp"
+            android:layout_height="4dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_badge_mono" />
+    </FrameLayout>
+
+    <!-- Top banners handled inside topBannerStack -->
+
+    <!-- Wi-Fi Drop Reconnecting Banner (shown ONLY during actual TCP link disconnect) -->
+    <TextView
+        android:id="@+id/tvMirrorReconnecting"
+        style="@style/TextMonoMd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_hud_pill"
+        android:paddingStart="16dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="10dp"
+        android:text="@string/mirror_reconnecting"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Slide-up Telemetry Info Sheet (opened from pill button; hidden by default) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mirrorInfoSheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="78dp"
+        android:background="@drawable/bg_bento_card"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvInfoTitle"
+            style="@style/TextTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/mirror_info_title"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@id/badgeInfoOnline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/badgeInfoOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_secure"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="3dp"
+            app:layout_constraintBottom_toBottomOf="@id/tvInfoTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvInfoTitle">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_dot_green" />
+
+            <TextView
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/status_online"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/dividerInfo1"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/border_subtle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvInfoTitle" />
+
+        <TextView
+            android:id="@+id/labelInfoHost"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_host_status"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dividerInfo1" />
+
+        <TextView
+            android:id="@+id/tvInfoHostStatus"
+            style="@style/TextBodySm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:gravity="end"
+            android:text="@string/host_status_locked"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/labelInfoHost"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/labelInfoHost"
+            app:layout_constraintTop_toTopOf="@id/labelInfoHost" />
+
+        <TextView
+            android:id="@+id/labelInfoClipboard"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/label_clipboard_sync"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelInfoHost" />
+
+        <TextView
+            style="@style/TextBodySm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:gravity="end"
+            android:text="@string/clipboard_sync_value"
+            android:textColor="@color/text_primary"
+            app:layout_constraintBottom_toBottomOf="@id/labelInfoClipboard"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/labelInfoClipboard"
+            app:layout_constraintTop_toTopOf="@id/labelInfoClipboard" />
+
+        <TextView
+            android:id="@+id/labelInfoAudio"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/label_audio_buffer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelInfoClipboard" />
+
+        <TextView
+            android:id="@+id/tvInfoAudioBuffer"
+            style="@style/TextBodySm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:gravity="end"
+            android:text="@string/audio_buffer_value"
+            android:textColor="@color/accent_signal"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/labelInfoAudio"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/labelInfoAudio"
+            app:layout_constraintTop_toTopOf="@id/labelInfoAudio" />
+
+        <TextView
+            android:id="@+id/labelInfoTouch"
+            style="@style/TextMonoSm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/label_last_touch"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelInfoAudio" />
+
+        <TextView
+            android:id="@+id/tvInfoLastTouch"
+            style="@style/TextMonoSm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:gravity="end"
+            android:maxLines="1"
+            android:text="@string/touch_idle"
+            android:textColor="@color/text_primary"
+            app:layout_constraintBottom_toBottomOf="@id/labelInfoTouch"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/labelInfoTouch"
+            app:layout_constraintTop_toTopOf="@id/labelInfoTouch" />
+
+        <View
+            android:id="@+id/dividerInfo2"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/border_subtle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/labelInfoTouch" />
+
+        <LinearLayout
+            android:id="@+id/actionsRow1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dividerInfo2">
+
+            <TextView
+                android:id="@+id/btnInfoNotifications"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_badge_mono"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/btn_notifications"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/btnInfoQuickSettings"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_badge_mono"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/btn_quick_settings"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/actionsRow2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/actionsRow1">
+
+            <TextView
+                android:id="@+id/btnInfoLockScreen"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_badge_mono"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/btn_lock_screen"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/btnInfoType"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_badge_action"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/btn_type"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnInfoSessionReport"
+            style="@style/TextMonoSm"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_badge_mono"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/btn_copy_session_report"
+            android:textColor="@color/text_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/actionsRow2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Floating Dark (#18181B) Collapsible & Draggable Control Pill -->
+    <FrameLayout
+        android:id="@+id/hudPillContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="20dp">
+
+        <!-- Expanded Pill (44dp high) -->
+        <LinearLayout
+            android:id="@+id/hudPillExpanded"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_hud_pill"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp">
+
+            <ImageButton
+                android:id="@+id/btnHudCollapse"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_circle_hud_btn"
+                android:contentDescription="@string/cd_hud_toggle"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_tune"
+                app:tint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btnHudBack"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="2dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/cd_back"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_back"
+                app:tint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btnHudHome"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/cd_home"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_home"
+                app:tint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btnHudRecents"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/cd_recents"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_recents"
+                app:tint="@color/white" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="18dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="6dp"
+                android:background="@color/hud_divider" />
+
+            <ImageButton
+                android:id="@+id/btnHudInfo"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_circle_hud_btn"
+                android:contentDescription="@string/cd_hud_info"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_shield"
+                app:tint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btnHudAudio"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_circle_hud_btn"
+                android:contentDescription="@string/cd_toggle_audio"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_volume"
+                app:tint="@color/accent_signal" />
+
+            <ImageButton
+                android:id="@+id/btnHudClose"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_circle_orange"
+                android:contentDescription="@string/cd_close_mirror"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_close"
+                app:tint="@color/white" />
+        </LinearLayout>
+
+        <!-- Collapsed Circular Handle (minimal footprint) -->
+        <FrameLayout
+            android:id="@+id/hudPillCollapsed"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_hud_pill"
+            android:clickable="true"
+            android:contentDescription="@string/cd_hud_toggle"
+            android:focusable="true"
+            android:visibility="gone">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_dot_orange" />
+        </FrameLayout>
+    </FrameLayout>
+
+</FrameLayout>

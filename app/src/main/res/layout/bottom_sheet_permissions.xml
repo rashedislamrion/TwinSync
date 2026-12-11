@@ -1,0 +1,1640 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/diagScrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:id="@+id/diagContentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/screen_margin"
+        android:paddingTop="@dimen/space_md"
+        android:paddingEnd="@dimen/screen_margin"
+        android:paddingBottom="@dimen/space_xl">
+
+        <!-- Top Diagnostics Navigation Bar -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg">
+
+            <ImageButton
+                android:id="@+id/btnDiagBack"
+                android:layout_width="@dimen/icon_btn"
+                android:layout_height="@dimen/icon_btn"
+                android:background="@drawable/bg_circle_icon_btn"
+                android:contentDescription="@string/cd_back"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_arrow_back"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvDiagTitle"
+                style="@style/TextTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_md"
+                android:layout_marginEnd="@dimen/space_sm"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/diag_title"
+                app:layout_constraintBottom_toTopOf="@id/tvDiagSubtitle"
+                app:layout_constraintEnd_toStartOf="@id/badgePassSummary"
+                app:layout_constraintStart_toEndOf="@id/btnDiagBack"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvDiagSubtitle"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_md"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="@dimen/space_sm"
+                android:autoSizeMaxTextSize="10sp"
+                android:autoSizeMinTextSize="7sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/diag_subtitle"
+                android:textAllCaps="false"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/badgePassSummary"
+                app:layout_constraintStart_toEndOf="@id/btnDiagBack"
+                app:layout_constraintTop_toBottomOf="@id/tvDiagTitle" />
+
+            <LinearLayout
+                android:id="@+id/badgePassSummary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_mono"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingTop="5dp"
+                android:paddingEnd="10dp"
+                android:paddingBottom="5dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <View
+                    android:id="@+id/dotPassSummary"
+                    android:layout_width="6dp"
+                    android:layout_height="6dp"
+                    android:background="@drawable/bg_dot_orange" />
+
+                <TextView
+                    android:id="@+id/tvPassSummary"
+                    style="@style/TextMonoMd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    tools:text="3 / 4 PASS" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Hardware Profile Bento Card -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <TextView
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/diag_hw_profile"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/badgeRamBudget"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/badgeRamBudget" />
+
+            <TextView
+                android:id="@+id/badgeRamBudget"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_dark"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/diag_ram_budget"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvLowMemTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="-0.015"
+                android:text="@string/diag_low_mem_title"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/badgeRamBudget" />
+
+            <TextView
+                android:id="@+id/tvLowMemDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/diag_low_mem_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvLowMemTitle" />
+
+            <View
+                android:id="@+id/dividerHw"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvLowMemDesc" />
+
+            <TextView
+                android:id="@+id/labelHeap"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/diag_heap_label"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerHw" />
+
+            <TextView
+                android:id="@+id/tvHeapValue"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/labelHeap"
+                app:layout_constraintStart_toEndOf="@id/labelHeap"
+                app:layout_constraintTop_toTopOf="@id/labelHeap"
+                tools:text="14.2 / 48 MB" />
+
+            <FrameLayout
+                android:id="@+id/heapProgressTrack"
+                android:layout_width="84dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_progress_track"
+                app:layout_constraintBottom_toBottomOf="@id/labelHeap"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/labelHeap">
+
+                <View
+                    android:id="@+id/heapProgressFill"
+                    android:layout_width="32dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_progress_fill" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Card 1: Wi-Fi P2P / Nearby Devices -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivWifiIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_wifi_direct"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvWifiTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="9.5sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/perm_wifi_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeWifi"
+                app:layout_constraintStart_toEndOf="@id/ivWifiIcon"
+                app:layout_constraintTop_toTopOf="@id/ivWifiIcon" />
+
+            <TextView
+                android:id="@+id/tvWifiSub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_wifi_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeWifi"
+                app:layout_constraintStart_toEndOf="@id/ivWifiIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvWifiTitle" />
+
+            <TextView
+                android:id="@+id/badgeWifi"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_secure"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_granted"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivWifiIcon" />
+
+            <TextView
+                android:id="@+id/tvWifiDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/perm_wifi_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivWifiIcon" />
+
+            <View
+                android:id="@+id/dividerWifi"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvWifiDesc" />
+
+            <TextView
+                android:id="@+id/tvWifiFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_wifi_footer"
+                app:layout_constraintEnd_toStartOf="@id/tvWifiFooterRight"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerWifi" />
+
+            <TextView
+                android:id="@+id/tvWifiFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_wifi_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/tvWifiFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvWifiFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnWifiAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvWifiDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_gear"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/perm_wifi_btn"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Card 2: POST_NOTIFICATIONS (Android 13+ Heads-Up & Link Status) -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardPostNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivPostNotifIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_bell"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvPostNotifTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="9.5sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/perm_post_notif_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgePostNotif"
+                app:layout_constraintStart_toEndOf="@id/ivPostNotifIcon"
+                app:layout_constraintTop_toTopOf="@id/ivPostNotifIcon" />
+
+            <TextView
+                android:id="@+id/tvPostNotifSub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_post_notif_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgePostNotif"
+                app:layout_constraintStart_toEndOf="@id/ivPostNotifIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvPostNotifTitle" />
+
+            <TextView
+                android:id="@+id/badgePostNotif"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_secure"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_granted"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivPostNotifIcon" />
+
+            <TextView
+                android:id="@+id/tvPostNotifDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/perm_post_notif_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivPostNotifIcon" />
+
+            <View
+                android:id="@+id/dividerPostNotif"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvPostNotifDesc" />
+
+            <TextView
+                android:id="@+id/tvPostNotifFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_post_notif_footer"
+                app:layout_constraintEnd_toStartOf="@id/tvPostNotifFooterRight"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerPostNotif" />
+
+            <TextView
+                android:id="@+id/tvPostNotifFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_post_notif_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/tvPostNotifFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvPostNotifFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnPostNotifAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvPostNotifDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_bell"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/perm_post_notif_btn"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Card 3: Notification Listener -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivNotifIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_bell"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvNotifTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="9.5sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/perm_notif_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeNotif"
+                app:layout_constraintStart_toEndOf="@id/ivNotifIcon"
+                app:layout_constraintTop_toTopOf="@id/ivNotifIcon" />
+
+            <TextView
+                android:id="@+id/tvNotifSub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_notif_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeNotif"
+                app:layout_constraintStart_toEndOf="@id/ivNotifIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvNotifTitle" />
+
+            <TextView
+                android:id="@+id/badgeNotif"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_secure"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_granted"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivNotifIcon" />
+
+            <TextView
+                android:id="@+id/tvNotifDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/perm_notif_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivNotifIcon" />
+
+            <View
+                android:id="@+id/dividerNotif"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvNotifDesc" />
+
+            <TextView
+                android:id="@+id/tvNotifFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_notif_footer"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifFooterRight"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerNotif" />
+
+            <TextView
+                android:id="@+id/tvNotifFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_notif_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/tvNotifFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvNotifFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnNotifAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvNotifDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_gear"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/perm_notif_btn"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Restricted Settings / Android Go Inline Help -->
+            <LinearLayout
+                android:id="@+id/helpNotifRestricted"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnNotifAction">
+
+                <TextView
+                    style="@style/TextBodySm"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/restricted_help_text"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/btnNotifAppInfo"
+                    style="@style/TextMonoSm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_pill_outline"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:paddingStart="12dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="6dp"
+                    android:text="@string/btn_open_app_info"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvNotifAdbCmd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_code_box"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="monospace"
+                    android:padding="8dp"
+                    android:text="@string/adb_restricted_cmd"
+                    android:textColor="@color/text_primary"
+                    android:textSize="10sp" />
+
+                <TextView
+                    style="@style/TextMonoSm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/adb_copy_hint"
+                    android:textSize="9sp" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Card 3: Accessibility Touch -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardA11y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_card_action_needed"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivA11yIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_orange_tint"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_touch"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/accent_signal" />
+
+            <TextView
+                android:id="@+id/tvA11yTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="9.5sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/perm_a11y_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeA11y"
+                app:layout_constraintStart_toEndOf="@id/ivA11yIcon"
+                app:layout_constraintTop_toTopOf="@id/ivA11yIcon" />
+
+            <TextView
+                android:id="@+id/tvA11ySub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_a11y_sub_needed"
+                android:textColor="@color/accent_signal"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeA11y"
+                app:layout_constraintStart_toEndOf="@id/ivA11yIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvA11yTitle" />
+
+            <TextView
+                android:id="@+id/badgeA11y"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_action"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_action_needed"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivA11yIcon" />
+
+            <TextView
+                android:id="@+id/tvA11yDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/perm_a11y_desc"
+                android:textColor="@color/text_primary"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivA11yIcon" />
+
+            <View
+                android:id="@+id/dividerA11y"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/border_subtle"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvA11yDesc" />
+
+            <TextView
+                android:id="@+id/tvA11yFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_a11y_footer"
+                android:visibility="gone"
+                app:layout_constraintEnd_toStartOf="@id/tvA11yFooterRight"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerA11y" />
+
+            <TextView
+                android:id="@+id/tvA11yFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_a11y_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/tvA11yFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvA11yFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnA11yAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvA11yDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_gear"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/perm_a11y_btn"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Restricted Settings / Android Go Inline Help -->
+            <LinearLayout
+                android:id="@+id/helpA11yRestricted"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnA11yAction">
+
+                <TextView
+                    style="@style/TextBodySm"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/restricted_help_text"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/btnA11yAppInfo"
+                    style="@style/TextMonoSm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_pill_outline"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:paddingStart="12dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="6dp"
+                    android:text="@string/btn_open_app_info"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvA11yAdbCmd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_code_box"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="monospace"
+                    android:padding="8dp"
+                    android:text="@string/adb_restricted_cmd"
+                    android:textColor="@color/text_primary"
+                    android:textSize="10sp" />
+
+                <TextView
+                    style="@style/TextMonoSm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/adb_copy_hint"
+                    android:textSize="9sp" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Card 4: Battery Exemption -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivBatteryIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_battery"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvBatteryTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="9.5sp"
+                android:autoSizeStepGranularity="0.5sp"
+                android:autoSizeTextType="uniform"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/perm_battery_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeBatteryPerm"
+                app:layout_constraintStart_toEndOf="@id/ivBatteryIcon"
+                app:layout_constraintTop_toTopOf="@id/ivBatteryIcon" />
+
+            <TextView
+                android:id="@+id/tvBatterySub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_battery_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeBatteryPerm"
+                app:layout_constraintStart_toEndOf="@id/ivBatteryIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvBatteryTitle" />
+
+            <TextView
+                android:id="@+id/badgeBatteryPerm"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_secure"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_granted"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivBatteryIcon" />
+
+            <TextView
+                android:id="@+id/tvBatteryDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/perm_battery_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivBatteryIcon" />
+
+            <View
+                android:id="@+id/dividerBattery"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvBatteryDesc" />
+
+            <TextView
+                android:id="@+id/tvBatteryFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/perm_battery_footer"
+                app:layout_constraintEnd_toStartOf="@id/tvBatteryFooterRight"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerBattery" />
+
+            <TextView
+                android:id="@+id/tvBatteryFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_battery_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/tvBatteryFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvBatteryFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnBatteryAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvBatteryDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_gear"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/perm_battery_btn"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Permission Card 5: Audio Capture (RECORD_AUDIO) -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardAudioCapture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivAudioCaptureIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_volume"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvAudioCaptureTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/audio_capture_title"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeAudioCapture"
+                app:layout_constraintStart_toEndOf="@id/ivAudioCaptureIcon"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvAudioCaptureSub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:text="@string/audio_capture_subtitle"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeAudioCapture"
+                app:layout_constraintStart_toEndOf="@id/ivAudioCaptureIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvAudioCaptureTitle" />
+
+            <TextView
+                android:id="@+id/badgeAudioCapture"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_secure"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/badge_granted"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvAudioCaptureDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Allows capturing device playback audio when sharing screen to the controller. Never recorded to disk or cloud."
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivAudioCaptureIcon" />
+
+            <View
+                android:id="@+id/dividerAudioCapture"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/border_subtle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvAudioCaptureDesc" />
+
+            <TextView
+                android:id="@+id/tvAudioCaptureFooterLeft"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="RECORD_AUDIO"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dividerAudioCapture" />
+
+            <TextView
+                android:id="@+id/tvAudioCaptureFooterRight"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/perm_battery_ready"
+                android:textColor="@color/status_secure"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/tvAudioCaptureFooterLeft"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvAudioCaptureFooterLeft" />
+
+            <LinearLayout
+                android:id="@+id/btnAudioCaptureAction"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvAudioCaptureDesc">
+
+                <ImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_gear"
+                    app:tint="@color/white" />
+
+                <TextView
+                    style="@style/TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Grant Audio Capture"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Privacy Toggle: Hide Message Text on Controller -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardHideMessageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivHideTextIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_lock"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvHideTextTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/privacy_hide_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeHideText"
+                app:layout_constraintStart_toEndOf="@id/ivHideTextIcon"
+                app:layout_constraintTop_toTopOf="@id/ivHideTextIcon" />
+
+            <TextView
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/privacy_hide_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeHideText"
+                app:layout_constraintStart_toEndOf="@id/ivHideTextIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvHideTextTitle" />
+
+            <TextView
+                android:id="@+id/badgeHideText"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_mono"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/adv_p2p_badge_off"
+                android:textColor="@color/text_secondary"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivHideTextIcon" />
+
+            <TextView
+                android:id="@+id/tvHideTextDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/privacy_hide_desc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivHideTextIcon" />
+
+            <TextView
+                android:id="@+id/btnHideTextToggle"
+                style="@style/TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_outline"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/privacy_hide_btn_off"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvHideTextDesc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!-- Touch Mode Preference: Live vs Safe -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardTouchMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivTouchModeIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_touch"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvTouchModeTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/touch_mode_title"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeTouchMode"
+                app:layout_constraintStart_toEndOf="@id/ivTouchModeIcon"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvTouchModeSub"
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:text="@string/touch_mode_subtitle"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeTouchMode"
+                app:layout_constraintStart_toEndOf="@id/ivTouchModeIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvTouchModeTitle" />
+
+            <TextView
+                android:id="@+id/badgeTouchMode"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_action"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/touch_mode_live"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvTouchModeDesc"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Live mode streams ~40ms stroke chunks in real time. Safe mode buffers the full stroke on finger lift."
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivTouchModeIcon" />
+
+            <TextView
+                android:id="@+id/btnTouchModeToggle"
+                style="@style/TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_dark"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="Switch to Safe Mode"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTouchModeDesc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <!-- Advanced: Optional Wi-Fi Direct Transport -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardAdvancedWifiDirect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:background="@drawable/bg_bento_card"
+            android:padding="@dimen/space_lg">
+
+            <ImageView
+                android:id="@+id/ivAdvP2pIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle_segmented"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_wifi_direct"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tvAdvP2pTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@string/adv_p2p_title"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/badgeAdvP2p"
+                app:layout_constraintStart_toEndOf="@id/ivAdvP2pIcon"
+                app:layout_constraintTop_toTopOf="@id/ivAdvP2pIcon" />
+
+            <TextView
+                style="@style/TextMonoSm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/adv_p2p_sub"
+                android:textSize="9sp"
+                app:layout_constraintEnd_toStartOf="@id/badgeAdvP2p"
+                app:layout_constraintStart_toEndOf="@id/ivAdvP2pIcon"
+                app:layout_constraintTop_toBottomOf="@id/tvAdvP2pTitle" />
+
+            <TextView
+                android:id="@+id/badgeAdvP2p"
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_mono"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="@string/adv_p2p_badge_off"
+                android:textColor="@color/text_secondary"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivAdvP2pIcon" />
+
+            <TextView
+                android:id="@+id/tvAdvP2pWarning"
+                style="@style/TextBodySm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/adv_p2p_warning"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivAdvP2pIcon" />
+
+            <TextView
+                android:id="@+id/btnAdvP2pToggle"
+                style="@style/TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_outline"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/adv_p2p_btn_enable"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvAdvP2pWarning" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Card: On-Device Hardware & Protocol Diagnostics -->
+        <LinearLayout
+            android:id="@+id/cardDeviceCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_bento_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/TextMonoSm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DEVICE CHECK &amp; DIAGNOSTICS"
+                android:textColor="@color/accent_signal"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/TextBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Run a self-contained diagnostic sequence covering Hardware, Permissions, AES-256-GCM, TCP Loopback, Video Ladder, and Audio with ZERO ADB needed."
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/btnRunDeviceCheck"
+                style="@style/TextMonoSm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_pill_orange"
+                android:gravity="center"
+                android:paddingVertical="12dp"
+                android:text="RUN DEVICE CHECK"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btnCopySessionReport"
+                style="@style/TextMonoSm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_badge_mono"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:paddingVertical="10dp"
+                android:text="@string/btn_copy_session_report"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Bottom Action: Return to Dashboard -->
+        <LinearLayout
+            android:id="@+id/btnReturnDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_pill_outline"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_check"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                style="@style/TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/btn_return_dashboard"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
