@@ -1,0 +1,13 @@
+# Automation test activities & reflection proxies for QA builds
+-keep class com.example.twinsync.input.TouchTargetActivity { *; }
+-keep class com.example.twinsync.input.TouchTargetActivity$* { *; }
+-keep class com.example.twinsync.stream.CornerChartActivity { *; }
+-keep class com.example.twinsync.stream.CornerChartActivity$* { *; }
+-keep class com.example.twinsync.input.SelfTest4Runner { *; }
+-keep class com.example.twinsync.input.TouchTargetProxy { *; }
+-keep class com.example.twinsync.stream.SelfTest3Runner { *; }
+-keep class com.example.twinsync.link.SelfTestRunner { *; }
+-keep class com.example.twinsync.link.SelfTest2Runner { *; }
+-keep class com.example.twinsync.service.ScreenShareService$* { *; }
+-keep class com.example.twinsync.audio.AudioCapturePipeline$* { *; }
+-keep class com.example.twinsync.audio.AudioPlayer$* { *; }

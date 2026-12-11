@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#c8c5ca", "on-secondary-fixed": "#3b0900", "surface-container-highest": "#e3e1ec", "on-secondary-container": "#541100", "background": "#fbf8ff", "primary-fixed-dim": "#c8c5ca", "on-error-container": "#93000a", "secondary-container": "#ff5722", "secondary-fixed-dim": "#ffb5a0", "on-secondary": "#ffffff", "secondary-fixed": "#ffdbd1", "outline": "#77767b", "on-secondary-fixed-variant": "#862200", "primary": "#000000", "outline-variant": "#c8c5cb", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#62df7d", "primary-container": "#1b1b1e", "on-error": "#ffffff", "on-primary-fixed-variant": "#47464a", "on-tertiary-container": "#009842", "surface-tint": "#5f5e61", "surface-container": "#eeedf7", "surface-bright": "#fbf8ff", "surface-container-low": "#f4f2fd", "on-background": "#1a1b22", "inverse-on-surface": "#f1effa", "on-primary-container": "#858387", "surface": "#fbf8ff", "on-surface": "#1a1b22", "on-primary-fixed": "#1b1b1e", "tertiary-container": "#002109", "on-tertiary-fixed": "#002109", "on-primary": "#ffffff", "error-container": "#ffdad6", "tertiary-fixed": "#7ffc97", "on-surface-variant": "#47464b", "surface-container-high": "#e8e7f1", "secondary": "#b02f00", "primary-fixed": "#e4e1e6", "tertiary": "#000000", "error": "#ba1a1a", "inverse-surface": "#2f3038", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005320", "surface-variant": "#e3e1ec", "surface-dim": "#dad9e3" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-md": "0.75rem", "space-xs": "0.25rem", "space-lg": "1rem", "space-xl": "1.5rem" }, "fontFamily": { "label-mono-lg": ["JetBrains Mono"], "body-lg": ["Inter"], "button-text": ["Inter"], "headline-sm": ["Inter"], "label-mono-md": ["JetBrains Mono"], "label-mono-sm": ["JetBrains Mono"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "label-mono-lg": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }], "body-lg": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "button-text": ["14px", { "lineHeight": "18px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-mono-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }], "label-mono-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.06em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-14 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-2 h-2 rounded-full bg-secondary-container"></div><h1 class="font-label-mono-lg text-label-mono-lg uppercase tracking-widest text-on-surface">Diagnostics</h1></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-2 py-0.5 rounded-full bg-surface-container"><span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase">SYNC // 99.4%</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col w-full px-gutter pt-14 pb-20 bg-surface"><div class="flex flex-col w-full gap-space-lg select-none">
+<!-- Top Diagnostics Navigation Bar -->
+<header class="flex items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-md min-w-0">
+<button aria-label="Navigate back" class="w-10 h-10 shrink-0 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-variant transition-colors" id="btn-back" style="border: 1px solid #E4E4E7;" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary">arrow_back</span>
+</button>
+<div class="flex flex-col min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">Diagnostics</h2>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant truncate">Go-Edition &amp; RAM Optimization</span>
+</div>
+</div>
+<div class="shrink-0 bg-surface-container px-3 py-1 rounded-full flex items-center gap-1.5" style="border: 1px solid #E4E4E7;">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-mono-md text-label-mono-md font-semibold text-on-surface tracking-wider uppercase">3 / 4 PASS</span>
+</div>
+</header>
+<!-- Hardware Profile Bento Card -->
+<section class="bg-surface-container-lowest rounded-[18px] p-space-lg flex flex-col gap-2" style="border: 1px solid #E4E4E7;">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm font-semibold text-on-surface-variant uppercase tracking-wider">HARDWARE PROFILE</span>
+<span class="bg-primary text-on-primary font-label-mono-sm text-label-mono-sm font-semibold px-2 py-0.5 rounded-full uppercase tracking-wider">2GB RAM BUDGET</span>
+</div>
+<div class="flex flex-col mt-0.5">
+<h3 class="font-headline-sm text-[16px] leading-[22px] font-semibold text-on-surface">Low-Memory Protocol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-1">
+        Android Go background execution limits enforce zero-overdraw rendering and headless notification polling to stay within the 48MB heap constraint.
+      </p>
+</div>
+<!-- Telemetry Micro Gauge -->
+<div class="flex items-center justify-between pt-2 mt-1 border-t border-[#E4E4E7]">
+<div class="flex items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase">HEAP ALLOCATION:</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">24.2 / 48 MB</span>
+</div>
+<div class="w-24 h-1.5 bg-surface-container rounded-full overflow-hidden flex">
+<div class="w-[50%] h-full bg-on-tertiary-container"></div>
+</div>
+</div>
+</section>
+<!-- Diagnostics Checklist Grid -->
+<section aria-label="Permission Audit Checklist" class="flex flex-col gap-space-lg">
+<!-- Card 1: Wi-Fi P2P Direct -->
+<article class="bg-surface-container-lowest rounded-[18px] p-space-lg flex flex-col gap-2" style="border: 1px solid #E4E4E7;">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 shrink-0 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px] text-on-surface">wifi</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-[14px] leading-[18px] font-semibold text-on-surface">Wi-Fi P2P Direct</h4>
+<span class="font-label-mono-sm text-[9px] text-on-surface-variant tracking-wider uppercase">SOCKET CHANNEL</span>
+</div>
+</div>
+<span class="bg-[#DCFCE7] text-[#16A34A] font-label-mono-sm text-label-mono-sm font-semibold rounded-full px-2 py-0.5 tracking-wider uppercase">
+          GRANTED
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Direct socket binding on peer discovery channel.
+      </p>
+<footer class="border-t border-[#E4E4E7] pt-2 mt-1 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="truncate">PORT: 8988 • ZERO INTERNET REQ</span>
+<span class="text-[#16A34A] font-semibold shrink-0 uppercase ml-2">READY</span>
+</footer>
+</article>
+<!-- Card 2: Notification Listener -->
+<article class="bg-surface-container-lowest rounded-[18px] p-space-lg flex flex-col gap-2" style="border: 1px solid #E4E4E7;">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 shrink-0 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px] text-on-surface">notifications</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-[14px] leading-[18px] font-semibold text-on-surface">Notification Listener</h4>
+<span class="font-label-mono-sm text-[9px] text-on-surface-variant tracking-wider uppercase">SYSTEM INTERCEPT</span>
+</div>
+</div>
+<span class="bg-[#DCFCE7] text-[#16A34A] font-label-mono-sm text-label-mono-sm font-semibold rounded-full px-2 py-0.5 tracking-wider uppercase">
+          GRANTED
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Intercepts status bar alerts without polling disk.
+      </p>
+<footer class="border-t border-[#E4E4E7] pt-2 mt-1 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="truncate">BUFFER: 5 SLOTS (NO DISK IO)</span>
+<span class="text-[#16A34A] font-semibold shrink-0 uppercase ml-2">ACTIVE</span>
+</footer>
+</article>
+<!-- Card 3: Accessibility Touch (ACTION NEEDED CARD) -->
+<article class="bg-surface-container-lowest rounded-[18px] p-space-lg flex flex-col gap-2 transition-all" id="card-accessibility" style="border: 2px solid #FF5722;">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 shrink-0 rounded-full bg-[#FFEDD5] flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px] text-secondary-container">touch_app</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-[14px] leading-[18px] font-semibold text-on-surface">Accessibility Touch</h4>
+<span class="font-label-mono-sm text-[9px] text-secondary-container tracking-wider uppercase font-semibold">INPUT BRIDGE DETACHED</span>
+</div>
+</div>
+<span class="bg-secondary-container text-on-secondary font-label-mono-sm text-label-mono-sm font-semibold rounded-full px-2 py-0.5 tracking-wider uppercase shadow-none">
+          ACTION NEEDED
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">
+        Required to forward taps, swipes and Back/Home to the pocket host phone.
+      </p>
+<!-- Mechanical Action Button -->
+<button class="h-12 w-full mt-2 rounded-full bg-primary active:bg-primary-container text-on-primary font-button-text text-button-text font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer" id="btn-accessibility" type="button">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+<span>Open Accessibility Settings</span>
+</button>
+</article>
+<!-- Card 4: Battery Exemption -->
+<article class="bg-surface-container-lowest rounded-[18px] p-space-lg flex flex-col gap-2" style="border: 1px solid #E4E4E7;">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 shrink-0 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px] text-on-surface">bolt</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-[14px] leading-[18px] font-semibold text-on-surface">Battery Exemption</h4>
+<span class="font-label-mono-sm text-[9px] text-on-surface-variant tracking-wider uppercase">DOZE BYPASS</span>
+</div>
+</div>
+<span class="bg-[#DCFCE7] text-[#16A34A] font-label-mono-sm text-label-mono-sm font-semibold rounded-full px-2 py-0.5 tracking-wider uppercase">
+          GRANTED
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Ignores aggressive Android Go background doze killer.
+      </p>
+<footer class="border-t border-[#E4E4E7] pt-2 mt-1 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="truncate">WAKELOCK: LOW-POWER P2P</span>
+<span class="text-[#16A34A] font-semibold shrink-0 uppercase ml-2">WHITELISTED</span>
+</footer>
+</article>
+</section>
+<!-- Bottom Navigation Action Button -->
+<div class="pt-space-xs pb-safe">
+<button class="h-[52px] w-full rounded-full bg-surface-container-lowest active:bg-surface-container text-on-surface font-button-text text-button-text font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer" id="btn-return" style="border: 1px solid #E4E4E7;" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary">check_circle</span>
+<span>Return to Dashboard</span>
+</button>
+</div>
+</div>
+<script>
+  (function() {
+    const accBtn = document.getElementById('btn-accessibility');
+    const returnBtn = document.getElementById('btn-return');
+    const backBtn = document.getElementById('btn-back');
+
+    if (accBtn) {
+      accBtn.addEventListener('click', function() {
+        accBtn.classList.add('opacity-75');
+        const originalText = accBtn.innerHTML;
+        accBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Launching System Hub...</span>';
+        
+        setTimeout(() => {
+          accBtn.classList.remove('opacity-75');
+          accBtn.innerHTML = originalText;
+        }, 1200);
+      });
+    }
+
+    if (returnBtn) {
+      returnBtn.addEventListener('click', function() {
+        returnBtn.style.transform = 'scale(0.98)';
+        setTimeout(() => {
+          returnBtn.style.transform = '';
+          const dashNav = document.querySelector('nav a[data-path="dashboard"]');
+          if (dashNav) dashNav.click();
+        }, 100);
+      });
+    }
+
+    if (backBtn) {
+      backBtn.addEventListener('click', function() {
+        backBtn.style.transform = 'scale(0.92)';
+        setTimeout(() => {
+          backBtn.style.transform = '';
+          window.history.back();
+        }, 100);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.03)]" data-active-classes="text-primary font-semibold"><div class="h-16 px-gutter flex items-center justify-around"><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-mono-sm text-label-mono-sm tracking-wider uppercase">DASH</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="remote-hud" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span class="font-label-mono-sm text-label-mono-sm tracking-wider uppercase">REMOTE</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] px-2 transition-colors text-primary font-semibold" data-path="diagnostics" href="#"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-mono-sm text-label-mono-sm tracking-wider uppercase">DIAG</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="twin-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings_ethernet</span><span class="font-label-mono-sm text-label-mono-sm tracking-wider uppercase">CONFIG</span></a></div></nav></body></html>
