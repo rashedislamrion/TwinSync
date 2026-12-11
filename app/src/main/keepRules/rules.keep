@@ -1,0 +1,8 @@
+# TwinSync R8 Keep & Privacy Rules
+# Strip debug/verbose/info/warn logging in release builds so no sensitive state can ever leak to logcat.
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+    public static int i(...);
+    public static int w(...);
+}
