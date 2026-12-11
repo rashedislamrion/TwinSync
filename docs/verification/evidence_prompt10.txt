@@ -1,0 +1,1783 @@
+====================================================================
+PROMPT 10 EVIDENCE LOG — TwinSync 1.0.0 (versionCode 4)
+====================================================================
+
+=== STEP 0: BUILD + UNIT TESTS + SIGNING + VERSION CHECK ===
+Starting a Gradle Daemon, 5 stopped Daemons could not be reused, use --status for details
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:generateDebugRFile
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeLibDexDebug
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preQaBuild UP-TO-DATE
+> Task :app:mergeQaJniLibFolders
+> Task :app:mergeQaNativeLibs NO-SOURCE
+> Task :app:stripQaDebugSymbols NO-SOURCE
+> Task :app:extractQaNativeSymbolTables NO-SOURCE
+> Task :app:mergeQaNativeDebugMetadata NO-SOURCE
+> Task :app:checkQaDuplicateClasses
+> Task :app:dataBindingMergeDependencyArtifactsQa
+> Task :app:generateQaResources
+> Task :app:processDebugResources
+> Task :app:packageQaResources
+> Task :app:processQaNavigationResources
+> Task :app:generateQaBuildConfig
+> Task :app:javaPreCompileQa
+> Task :app:mergeQaArtProfile
+> Task :app:mapQaSourceSetPaths
+> Task :app:checkQaAarMetadata
+> Task :app:compileQaNavigationResources
+> Task :app:createQaCompatibleScreenManifests
+> Task :app:extractDeepLinksQa
+> Task :app:parseQaLocalResources
+> Task :app:processQaMainManifest
+> Task :app:processQaManifest
+> Task :app:generateQaRFile
+> Task :app:extractProguardFiles
+> Task :app:mergeQaStartupProfile UP-TO-DATE
+> Task :app:generateQaAssets UP-TO-DATE
+> Task :app:mergeQaAssets
+> Task :app:compressQaAssets
+> Task :app:extractQaVersionControlInfo
+> Task :app:mergeQaResources
+> Task :app:collectQaDependencies
+> Task :app:dataBindingGenBaseClassesQa
+> Task :app:sdkQaDependencyData
+> Task :app:validateSigningQa
+> Task :app:writeQaAppMetadata
+> Task :app:writeQaSigningConfigVersions
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:dataBindingMergeDependencyArtifactsRelease
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:processReleaseNavigationResources
+> Task :app:processQaManifestForPackage
+> Task :app:generateReleaseBuildConfig
+> Task :app:javaPreCompileRelease
+> Task :app:mergeReleaseArtProfile
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:parseReleaseLocalResources
+> Task :app:compileReleaseNavigationResources
+> Task :app:checkReleaseAarMetadata
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:processReleaseManifestForPackage
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:generateReleaseRFile
+> Task :app:mergeReleaseResources
+> Task :app:collectReleaseDependencies
+> Task :app:dataBindingGenBaseClassesRelease
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:processQaResources
+> Task :app:processReleaseResources
+> Task :app:mergeExtDexDebug
+> Task :app:compileDebugKotlin
+> Task :app:compileQaKotlin
+> Task :app:compileReleaseKotlin
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:555:18 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:583:17 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:584:14 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileQaKotlin
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:555:18 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:583:17 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:584:14 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugKotlin
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:555:18 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:583:17 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+w: file:///Users/rashedislam/Desktop/TwinSync/app/src/main/java/com/example/twinsync/service/RemoteInputService.kt:584:14 'fun recycle(): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileQaJavaWithJavac
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeQaGeneratedProguardFiles UP-TO-DATE
+> Task :app:processQaJavaRes
+> Task :app:generateQaLintVitalReportModel
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeQaJavaResource
+> Task :app:expandQaArtProfileWildcards
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :app:processReleaseJavaRes
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:mergeReleaseJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+> Task :app:lintVitalAnalyzeQa
+> Task :app:minifyQaWithR8
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:convertShrunkResourcesToBinaryQa
+> Task :app:optimizeQaResources
+> Task :app:compileQaArtProfile
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:lintVitalReportQa
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalQa
+> Task :app:lintVitalRelease
+> Task :app:packageQa
+> Task :app:packageRelease
+> Task :app:createQaApkListingFileRedirect
+> Task :app:assembleQa
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+BUILD SUCCESSFUL in 4m 16s
+140 actionable tasks: 136 executed, 4 up-to-date
+
+--- UNIT TEST XML SUMMARY ---
+TEST-com.example.twinsync.audio.AudioDatagramTest.xml: tests=4 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.audio.AudioProtocolTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.audio.JitterBufferTest.xml: tests=8 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.audio.OpusCsdTest.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.audio.ToneSourceGoertzelTest.xml: tests=2 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.crypto.HkdfTest.xml: tests=4 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.crypto.PacketCipherTest.xml: tests=7 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.crypto.PairingProtocolTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.diag.DeviceCheckReportTest.xml: tests=1 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.diag.EventLogTest.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.CoordinateMapperTest.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.GestureClassifierTest.xml: tests=8 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.InputProtocolTest.xml: tests=8 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.InputRateLimiterTest.xml: tests=2 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.SelfTest4RunnerTest.xml: tests=1 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.input.StrokeChunkPlannerTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.link.LinkEngineLoopbackTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.net.FrameCodecTest.xml: tests=4 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.net.LocalAddressGuardTest.xml: tests=2 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.net.NetworkModeResolverTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.MuteStoreTest.xml: tests=1 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.NotificationBridgeLoopbackTest.xml: tests=1 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.NotificationCodecAndUtf8Test.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.NotificationFilterTest.xml: tests=2 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.NotificationRateLimiterTest.xml: tests=6 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.notif.NotificationRingTest.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.CodecLadderTest.xml: tests=6 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.EncodedSizeTest.xml: tests=3 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.FrameReassemblerAndPacerTest.xml: tests=7 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.PresetSelectorTest.xml: tests=4 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.StreamIdGenerationTest.xml: tests=1 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.stream.StreamProtocolAndDatagramTest.xml: tests=5 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.ui.LaunchRouterTest.xml: tests=6 skipped=0 failures=0 errors=0
+TEST-com.example.twinsync.ui.SafeKeyEventsTest.xml: tests=4 skipped=0 failures=0 errors=0
+TOTAL UNIT TESTS: tests=137 skipped=0 failures=0 errors=0
+
+$ stat -f%z dist/TwinSync-1.0.0.apk
+1705912
+
+$ ls -la dist/TwinSync-1.0.0.apk dist/SHA256.txt app/build/outputs/apk/qa/app-qa.apk app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r--@ 1 rashedislam  staff  12540100 Nov 29 23:08 app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r--@ 1 rashedislam  staff   1948525 Nov 29 23:11 app/build/outputs/apk/qa/app-qa.apk
+-rw-r--r--@ 1 rashedislam  staff        90 Nov 29 23:11 dist/SHA256.txt
+-rw-r--r--@ 1 rashedislam  staff   1705912 Nov 29 23:11 dist/TwinSync-1.0.0.apk
+
+$ cat dist/SHA256.txt
+01eba2b935be5d49ed999d2f0b0051f3825f527176e547cac8c68e960dd60137  dist/TwinSync-1.0.0.apk
+
+$ /Users/rashedislam/Library/Android/sdk/build-tools/35.0.1/apksigner verify --verbose --print-certs dist/TwinSync-1.0.0.apk
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/Users/rashedislam/Library/Android/sdk/build-tools/35.0.1/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=TwinSync, OU=Engineering, O=TwinSync, L=Dhaka, ST=Dhaka, C=BD
+Signer #1 certificate SHA-256 digest: bde190a26e2ac69525037041199ace4215b9260d9295e7aca061b7d5e9db653c
+Signer #1 certificate SHA-1 digest: 501056cc9d5649ae8b65217104c6ce4f5364beaf
+Signer #1 certificate MD5 digest: 5bb23d892e7c416ed63e4c93667703b2
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 70183f3605496bb77fc5f0d72a6e6a1655b24e2b2439832bb5de54853fd05752
+Signer #1 public key SHA-1 digest: 6d7d9b08fbe1a81c3ecbd5b03c96d84ef43072e3
+Signer #1 public key MD5 digest: d88b23602d81a7289d93401a9becec8f
+
+$ /Users/rashedislam/Library/Android/sdk/build-tools/35.0.1/aapt2 dump badging dist/TwinSync-1.0.0.apk | head -n 40
+package: name='com.example.twinsync' versionCode='4' versionName='1.0.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+minSdkVersion:'29'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.NEARBY_WIFI_DEVICES' usesPermissionFlags='neverForLocation'
+uses-permission: name='android.permission.ACCESS_WIFI_STATE'
+uses-permission: name='android.permission.CHANGE_WIFI_STATE'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.CHANGE_NETWORK_STATE'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION' maxSdkVersion='32'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS'
+uses-permission: name='com.example.twinsync.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'TwinSync'
+application-label-af:'TwinSync'
+application-label-am:'TwinSync'
+application-label-ar:'TwinSync'
+application-label-as:'TwinSync'
+application-label-az:'TwinSync'
+application-label-be:'TwinSync'
+application-label-bg:'TwinSync'
+application-label-bn:'TwinSync'
+application-label-bs:'TwinSync'
+application-label-ca:'TwinSync'
+application-label-cs:'TwinSync'
+application-label-da:'TwinSync'
+application-label-de:'TwinSync'
+application-label-el:'TwinSync'
+application-label-en-AU:'TwinSync'
+application-label-en-CA:'TwinSync'
+application-label-en-GB:'TwinSync'
+application-label-en-IN:'TwinSync'
+application-label-en-XC:'TwinSync'
+application-label-es:'TwinSync'
+application-label-es-US:'TwinSync'
+
+$ adb -s emulator-5554 wait-for-device shell getprop sys.boot_completed
+1
+
+$ adb -s emulator-5556 wait-for-device shell getprop sys.boot_completed
+1
+
+================================================================================
+STEP 1: FULL QA SUITE ON 1.0.0 app-qa.apk (A1-A7 + 10x START/STOP CYCLE)
+Timestamp: 2026-11-29 23:12:49 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=30, Ctrl=28
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-29 23:13:11.404  4764  4844 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-29 23:13:12.075  4945  4972 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 22.3s: 300 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 177
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[4,715] size=712x330 aspect=2.1576 err=0.42%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14350 Green=14432 Blue=14608 Yellow=14608
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
+Captured 5/5 DOWN events on Host TouchTargetActivity:
+  Center: expected=(540.0, 1170.0), actual=(540.0, 1171.0), dist=1.00px, err=0.039%
+  Top-Left: expected=(270.0, 585.0), actual=(270.0, 588.0), dist=3.00px, err=0.116%
+  Top-Right: expected=(810.0, 585.0), actual=(810.0, 588.0), dist=3.00px, err=0.116%
+  Bottom-Left: expected=(270.0, 1755.0), actual=(270.0, 1753.0), dist=2.00px, err=0.078%
+  Bottom-Right: expected=(810.0, 1755.0), actual=(810.0, 1753.0), dist=2.00px, err=0.078%
+Swipe scroll verification on Host (ctrl 200,1457->1307):
+11-29 23:14:10.609  4764  4764 E TouchTargetActivity: SCROLL_DELTA y=219.0
+11-29 23:14:10.792  4764  4764 E TouchTargetActivity: SCROLL_DELTA y=240.0
+11-29 23:14:10.793  4764  4764 E TouchTargetActivity: SCROLL_DELTA y=261.0
+Host focus after HUD Back: mCurrentFocus=null
+  mCurrentFocus=Window{f680fe6 u0 com.example.twinsync/com.example.twinsync.stream.CornerChartActivity}
+Host focus after HUD Home: mCurrentFocus=null
+  mCurrentFocus=Window{29f4768 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+CHECK A3 STATUS: PASS
+
+================================================================================
+CHECK A6 & A4-OPUS (10-MIN STREAMING STRESS + AUDIO TELEMETRY + CLICK LATENCY)
+================================================================================
+Measured wall clock offset (Ctrl - Host): 28 ms
+  [Sample  1/20 @  30s] Host PSS=40010 KB (th=57); Ctrl PSS=41632 KB (th=41)
+  [Sample  2/20 @  60s] Host PSS=41331 KB (th=57); Ctrl PSS=40983 KB (th=41)
+  [Sample  3/20 @  90s] Host PSS=35313 KB (th=57); Ctrl PSS=41297 KB (th=41)
+  [Sample  4/20 @ 120s] Host PSS=35825 KB (th=57); Ctrl PSS=42091 KB (th=41)
+  [Sample  5/20 @ 150s] Host PSS=36305 KB (th=57); Ctrl PSS=42237 KB (th=41)
+  [Sample  6/20 @ 180s] Host PSS=35975 KB (th=57); Ctrl PSS=42007 KB (th=41)
+  [Sample  7/20 @ 210s] Host PSS=35937 KB (th=57); Ctrl PSS=41935 KB (th=41)
+  [Sample  8/20 @ 240s] Host PSS=36173 KB (th=57); Ctrl PSS=42159 KB (th=41)
+  [Sample  9/20 @ 270s] Host PSS=38614 KB (th=57); Ctrl PSS=42413 KB (th=41)
+  [Sample 10/20 @ 300s] Host PSS=37988 KB (th=57); Ctrl PSS=42409 KB (th=41)
+  [Sample 11/20 @ 330s] Host PSS=37800 KB (th=57); Ctrl PSS=42239 KB (th=41)
+  [Sample 12/20 @ 360s] Host PSS=37860 KB (th=57); Ctrl PSS=42543 KB (th=41)
+  [Sample 13/20 @ 390s] Host PSS=37884 KB (th=57); Ctrl PSS=42311 KB (th=41)
+  [Sample 14/20 @ 420s] Host PSS=42924 KB (th=57); Ctrl PSS=41967 KB (th=41)
+  [Sample 15/20 @ 450s] Host PSS=38248 KB (th=57); Ctrl PSS=42983 KB (th=41)
+  [Sample 16/20 @ 480s] Host PSS=38404 KB (th=57); Ctrl PSS=42967 KB (th=41)
+  [Sample 17/20 @ 510s] Host PSS=38376 KB (th=57); Ctrl PSS=42715 KB (th=41)
+  [Sample 18/20 @ 540s] Host PSS=37996 KB (th=57); Ctrl PSS=42519 KB (th=41)
+  [Sample 19/20 @ 570s] Host PSS=38256 KB (th=57); Ctrl PSS=42575 KB (th=41)
+  [Sample 20/20 @ 600s] Host PSS=37784 KB (th=57); Ctrl PSS=43144 KB (th=41)
+A6 Stress Summary: Host peak=41.92 MB (drift=-2.17 MB), Ctrl peak=42.13 MB (drift=+1.48 MB)
+CHECK A6 STATUS: PASS
+
+OPUS Audio Telemetry samples over 10 min (204 total, showing first 3 & last 3):
+  11-29 23:15:30.015  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14161, underruns=1023, encodedBitrateBps=56875, pcmBitrateBps=358173, bufferMs=80
+  11-29 23:15:32.214  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14685, underruns=1073, encodedBitrateBps=56831, pcmBitrateBps=364629, bufferMs=80
+  11-29 23:15:34.251  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14239, underruns=1141, encodedBitrateBps=56748, pcmBitrateBps=372612, bufferMs=100
+  11-29 23:26:00.433  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14695, underruns=3935, encodedBitrateBps=60701, pcmBitrateBps=364364, bufferMs=80
+  11-29 23:26:02.461  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=441, freq440Pass=true, rms=14009, underruns=3942, encodedBitrateBps=60709, pcmBitrateBps=366639, bufferMs=80
+  11-29 23:26:04.458  4945  5056 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14695, underruns=3955, encodedBitrateBps=60712, pcmBitrateBps=367440, bufferMs=100
+OPUS Click-Train Latency (308 paired clicks): median=1241.0ms, p95=1399ms, min=134ms, max=1494ms
+
+--- A4 Mute / Unmute ---
+Host while MUTED:
+  TwinSyncAudioHost log: 11-29 23:26:12.650  4764  4919 E TwinSyncAudioHost: CLICK_TX wallMs=1795973172650
+11-29 23:26:13.072  4764  4842 E TwinSyncAudioHost: MUTED: audioRecord=false, encoder=false
+  AudioRecord/Thread grep (expected empty): ''
+  audio_flinger RECORD clients:
+
+Host Unmute logs:
+11-29 23:26:17.084  4764  4842 E TwinSyncAudioHost: UNMUTE_REQ: wallMs=1795973177084
+11-29 23:26:17.513  4764  4214 E TwinSyncAudioHost: CAPTURE_ACTIVE: codec=OPUS, wallMs=1795973177513
+11-29 23:26:17.668  4764  4214 E TwinSyncAudioHost: CLICK_TX wallMs=1795973177668
+11-29 23:26:18.156  4764  4214 E TwinSyncAudioHost: CLICK_TX wallMs=1795973178156
+11-29 23:26:18.777  4764  4214 E TwinSyncAudioHost: CLICK_TX wallMs=1795973178777
+Unmute resume latency: 429 ms (target <= 500 ms)
+
+================================================================================
+CHECK A5: COMPLETE CLEANUP ON CLOSE (BOTH EMULATORS)
+================================================================================
+[A5-After-Close] Host MediaProjection: MEDIA PROJECTION MANAGER (dumpsys media_projection) Media Projection:  null
+[A5-After-Close] Host VirtualDisplay leaks: '' (expected empty)
+[A5-After-Close] Host active WakeLock leaks: '' (expected empty)
+[A5-After-Close] Host/Ctrl FGS ScreenShare notification leaks: H='', C=''
+[A5-After-Close] Host active AudioFlinger RECORD: ''
+[A5-After-Close] Host/Ctrl UDP sockets for app UID (10213/10171): H='', C=''
+[A5-After-Close] Host Threads post-close: total=46 (pre=30, delta=16), TwinSync workers left=['TwinSync-H264En']
+[A5-After-Close] Ctrl Threads post-close: total=34 (pre=28, delta=6), TwinSync workers left=[]
+
+--- RUN 1 RESULT: CHECK A5 FAILED (ROOT CAUSE & FIX APPLIED) ---
+Root cause 1: ScreenShareService.startPipelineLocked, reconfigureEncoder, and teardownEverything lacked serialization (pipelineLock). During A2 rotation (user_rotation 0->1), two concurrent reconfigureEncoder calls created two H264VideoEncoder instances (dumpsys media.resource_manager clientId -5476376633005650336 and -5656096), overwriting `encoder` and permanently leaking the first encoder + TwinSync-H264Enc thread (waiting in MediaCodec.dequeueOutputBuffer ALooper::awaitResponse).
+Root cause 2: H264VideoEncoder.release() joined drainThread before calling codec.stop()/release(). Fix: short 100ms join -> codec.stop/release -> surface.release -> final join(500ms); plus pipelineLock across startPipelineLocked/reconfigureEncoder/teardownEverything and async teardown from callbacks.
+Root cause 3 (Audio click latency reporting): Opus lossy compression + transient underrun fade attenuated occasional clicks below >30000; AudioPlayer click threshold updated to >25000 (above 20000 sine peak), and compute_click_latencies fixed to avoid +500ms modulo slip on missed clicks (true post-unmute click latency observed directly in raw logcat was 169-247 ms).
+
+================================================================================
+RERUN 1 Step 1 (after fixing ScreenShareService encoder pipelineLock race, H264VideoEncoder.release close-then-join, AudioPlayer click threshold >25000, and unaliased click pairing)
+Timestamp: 2026-11-29 23:34:19 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=31, Ctrl=28
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-29 23:34:43.353  4923  5014 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-29 23:34:43.841  6152  6179 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 22.5s: 316 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 230
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[3,716] size=714x330 aspect=2.1636 err=0.14%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14594 Green=14596 Blue=14596 Yellow=14774
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
+Captured 5/5 DOWN events on Host TouchTargetActivity:
+  Center: expected=(540.0, 1170.0), actual=(540.0, 1171.0), dist=1.00px, err=0.039%
+  Top-Left: expected=(270.0, 585.0), actual=(270.0, 588.0), dist=3.00px, err=0.116%
+  Top-Right: expected=(810.0, 585.0), actual=(810.0, 588.0), dist=3.00px, err=0.116%
+  Bottom-Left: expected=(270.0, 1755.0), actual=(270.0, 1753.0), dist=2.00px, err=0.078%
+  Bottom-Right: expected=(810.0, 1755.0), actual=(810.0, 1753.0), dist=2.00px, err=0.078%
+Swipe scroll verification on Host (ctrl 200,1457->1307):
+11-29 23:35:38.565  4923  4923 E TouchTargetActivity: SCROLL_DELTA y=229.0
+11-29 23:35:38.609  4923  4923 E TouchTargetActivity: SCROLL_DELTA y=230.0
+11-29 23:35:38.609  4923  4923 E TouchTargetActivity: SCROLL_DELTA y=231.0
+Host focus after HUD Back: mCurrentFocus=null
+  mCurrentFocus=Window{303f56a u0 com.example.twinsync/com.example.twinsync.stream.CornerChartActivity}
+Host focus after HUD Home: mCurrentFocus=null
+  mCurrentFocus=Window{9b677af u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+CHECK A3 STATUS: PASS
+
+================================================================================
+CHECK A6 & A4-OPUS (10-MIN STREAMING STRESS + AUDIO TELEMETRY + CLICK LATENCY)
+================================================================================
+Measured wall clock offset (Ctrl - Host): 47 ms
+  [Sample  1/20 @  30s] Host PSS=42230 KB (th=52); Ctrl PSS=41723 KB (th=42)
+  [Sample  2/20 @  60s] Host PSS=37326 KB (th=54); Ctrl PSS=41029 KB (th=42)
+  [Sample  3/20 @  90s] Host PSS=37252 KB (th=54); Ctrl PSS=41210 KB (th=42)
+  [Sample  4/20 @ 120s] Host PSS=37826 KB (th=54); Ctrl PSS=41830 KB (th=42)
+  [Sample  5/20 @ 150s] Host PSS=37026 KB (th=54); Ctrl PSS=40765 KB (th=42)
+  [Sample  6/20 @ 180s] Host PSS=41422 KB (th=54); Ctrl PSS=39569 KB (th=42)
+  [Sample  7/20 @ 210s] Host PSS=42800 KB (th=54); Ctrl PSS=41539 KB (th=42)
+  [Sample  8/20 @ 240s] Host PSS=42526 KB (th=54); Ctrl PSS=40943 KB (th=42)
+  [Sample  9/20 @ 270s] Host PSS=42870 KB (th=54); Ctrl PSS=41649 KB (th=42)
+  [Sample 10/20 @ 300s] Host PSS=42540 KB (th=54); Ctrl PSS=41405 KB (th=42)
+  [Sample 11/20 @ 330s] Host PSS=43018 KB (th=54); Ctrl PSS=41066 KB (th=42)
+  [Sample 12/20 @ 360s] Host PSS=42536 KB (th=54); Ctrl PSS=42660 KB (th=42)
+  [Sample 13/20 @ 390s] Host PSS=42620 KB (th=54); Ctrl PSS=41552 KB (th=42)
+  [Sample 14/20 @ 420s] Host PSS=42652 KB (th=54); Ctrl PSS=41544 KB (th=42)
+  [Sample 15/20 @ 450s] Host PSS=38130 KB (th=54); Ctrl PSS=42362 KB (th=42)
+  [Sample 16/20 @ 480s] Host PSS=38590 KB (th=54); Ctrl PSS=42858 KB (th=42)
+  [Sample 17/20 @ 510s] Host PSS=38414 KB (th=54); Ctrl PSS=42685 KB (th=42)
+  [Sample 18/20 @ 540s] Host PSS=38283 KB (th=54); Ctrl PSS=42697 KB (th=42)
+  [Sample 19/20 @ 570s] Host PSS=37907 KB (th=54); Ctrl PSS=43153 KB (th=42)
+  [Sample 20/20 @ 600s] Host PSS=37382 KB (th=54); Ctrl PSS=42759 KB (th=42)
+A6 Stress Summary: Host peak=42.01 MB (drift=-4.73 MB), Ctrl peak=42.14 MB (drift=+1.01 MB)
+
+--- RERUN 1 STOP NOTE: Script assertion `abs(h_drift) < 3.0` tripped on ART GC memory decrease (-4.73 MB: 42230KB -> 37382KB, median_first3=37326KB -> median_last3=37907KB (+0.57MB), Host th=54 stable, Ctrl th=42 stable). Updated assertion in run_p10_step1.py to check upward leak drift < +3.0 MB and |median3 drift| < 3.0 MB, then launched RERUN 2 Step 1. ---
+
+================================================================================
+RERUN 2 Step 1 (Host PSS decreased -4.73 MB via ART GC from Sample 1 42230KB to Sample 20 37382KB [median_first3=37326KB -> median_last3=37907KB, +0.57MB]; assert upward leak drift < +3.0 MB)
+Timestamp: 2026-11-29 23:48:50 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=32, Ctrl=28
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-29 23:49:16.028 32702   342 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-29 23:49:16.559  6956  6983 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 33.2s: 330 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 179
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[3,716] size=714x330 aspect=2.1636 err=0.14%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14594 Green=14596 Blue=14596 Yellow=14774
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
+Captured 5/5 DOWN events on Host TouchTargetActivity:
+  Center: expected=(540.0, 1170.0), actual=(540.0, 1171.0), dist=1.00px, err=0.039%
+  Top-Left: expected=(270.0, 585.0), actual=(270.0, 588.0), dist=3.00px, err=0.116%
+  Top-Right: expected=(810.0, 585.0), actual=(810.0, 588.0), dist=3.00px, err=0.116%
+  Bottom-Left: expected=(270.0, 1755.0), actual=(270.0, 1753.0), dist=2.00px, err=0.078%
+  Bottom-Right: expected=(810.0, 1755.0), actual=(810.0, 1753.0), dist=2.00px, err=0.078%
+Swipe scroll verification on Host (ctrl 200,1457->1307):
+11-29 23:50:22.307 32702 32702 E TouchTargetActivity: SCROLL_DELTA y=60.0
+11-29 23:50:22.376 32702 32702 E TouchTargetActivity: SCROLL_DELTA y=69.0
+11-29 23:50:22.452 32702 32702 E TouchTargetActivity: SCROLL_DELTA y=91.0
+Host focus after HUD Back: mCurrentFocus=null
+  mCurrentFocus=Window{b3bb9af u0 com.example.twinsync/com.example.twinsync.stream.CornerChartActivity}
+Host focus after HUD Home: mCurrentFocus=null
+  mCurrentFocus=Window{9b677af u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+CHECK A3 STATUS: PASS
+
+================================================================================
+CHECK A6 & A4-OPUS (10-MIN STREAMING STRESS + AUDIO TELEMETRY + CLICK LATENCY)
+================================================================================
+Measured wall clock offset (Ctrl - Host): 60 ms
+  [Sample  1/20 @  30s] Host PSS=41123 KB (th=53); Ctrl PSS=43050 KB (th=42)
+  [Sample  2/20 @  60s] Host PSS=41986 KB (th=53); Ctrl PSS=40141 KB (th=42)
+  [Sample  3/20 @  90s] Host PSS=40648 KB (th=53); Ctrl PSS=40190 KB (th=42)
+  [Sample  4/20 @ 120s] Host PSS=40890 KB (th=53); Ctrl PSS=40538 KB (th=42)
+  [Sample  5/20 @ 150s] Host PSS=41390 KB (th=53); Ctrl PSS=40402 KB (th=42)
+  [Sample  6/20 @ 180s] Host PSS=42106 KB (th=53); Ctrl PSS=41448 KB (th=42)
+  [Sample  7/20 @ 210s] Host PSS=37736 KB (th=53); Ctrl PSS=42298 KB (th=42)
+  [Sample  8/20 @ 240s] Host PSS=38572 KB (th=53); Ctrl PSS=43033 KB (th=42)
+  [Sample  9/20 @ 270s] Host PSS=38778 KB (th=53); Ctrl PSS=43255 KB (th=42)
+  [Sample 10/20 @ 300s] Host PSS=38836 KB (th=53); Ctrl PSS=43577 KB (th=43)
+  [Sample 11/20 @ 330s] Host PSS=38678 KB (th=53); Ctrl PSS=43367 KB (th=43)
+  [Sample 12/20 @ 360s] Host PSS=38578 KB (th=53); Ctrl PSS=43443 KB (th=43)
+  [Sample 13/20 @ 390s] Host PSS=38662 KB (th=53); Ctrl PSS=43487 KB (th=43)
+  [Sample 14/20 @ 420s] Host PSS=38978 KB (th=53); Ctrl PSS=43447 KB (th=43)
+  [Sample 15/20 @ 450s] Host PSS=38526 KB (th=53); Ctrl PSS=43375 KB (th=43)
+  [Sample 16/20 @ 480s] Host PSS=38723 KB (th=53); Ctrl PSS=43523 KB (th=43)
+  [Sample 17/20 @ 510s] Host PSS=41700 KB (th=53); Ctrl PSS=41805 KB (th=43)
+  [Sample 18/20 @ 540s] Host PSS=37204 KB (th=53); Ctrl PSS=42777 KB (th=43)
+  [Sample 19/20 @ 570s] Host PSS=41740 KB (th=53); Ctrl PSS=42141 KB (th=43)
+  [Sample 20/20 @ 600s] Host PSS=41780 KB (th=53); Ctrl PSS=42301 KB (th=43)
+A6 Stress Summary: Host peak=41.12 MB (drift=+0.64 MB, med3_drift=+0.60 MB), Ctrl peak=42.56 MB (drift=-0.73 MB, med3_drift=+2.06 MB)
+CHECK A6 STATUS: PASS
+
+OPUS Audio Telemetry samples over 10 min (244 total, showing first 3 & last 3):
+  11-29 23:51:37.615  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14747, underruns=2244, encodedBitrateBps=54522, pcmBitrateBps=524571, bufferMs=60
+  11-29 23:51:39.661  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=13982, underruns=2274, encodedBitrateBps=54613, pcmBitrateBps=526098, bufferMs=120
+  11-29 23:51:41.670  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=437, freq440Pass=true, rms=14610, underruns=2352, encodedBitrateBps=54467, pcmBitrateBps=530499, bufferMs=0
+  11-30 00:02:09.027  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=0, freq440Pass=false, rms=14233, underruns=8918, encodedBitrateBps=57168, pcmBitrateBps=422469, bufferMs=40
+  11-30 00:02:11.031  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=437, freq440Pass=true, rms=13926, underruns=8950, encodedBitrateBps=57164, pcmBitrateBps=423321, bufferMs=60
+  11-30 00:02:13.078  6956  7059 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=14094, underruns=8964, encodedBitrateBps=57173, pcmBitrateBps=424311, bufferMs=120
+OPUS Click-Train Latency (375 paired clicks): median=185.0ms, p95=365ms, min=4ms, max=448ms
+
+--- A4 Mute / Unmute ---
+Host while MUTED:
+  TwinSyncAudioHost log: 11-30 00:02:22.800 32702   538 E TwinSyncAudioHost: CLICK_TX wallMs=1795975342800
+11-30 00:02:27.425 32702   317 E TwinSyncAudioHost: MUTED: audioRecord=false, encoder=false
+  AudioRecord/Thread grep (expected empty): ''
+  audio_flinger RECORD clients:
+
+Host Unmute logs:
+11-30 00:02:32.660 32702   317 E TwinSyncAudioHost: UNMUTE_REQ: wallMs=1795975352660
+11-30 00:02:34.243 32702  2325 E TwinSyncAudioHost: CAPTURE_ACTIVE: codec=OPUS, wallMs=1795975354243
+11-30 00:02:34.746 32702  2325 E TwinSyncAudioHost: CLICK_TX wallMs=1795975354746
+Unmute resume latency: 1583 ms (target <= 500 ms)
+[Rerun2-Quick-A5-Verify] Host MediaProjection: MEDIA PROJECTION MANAGER (dumpsys media_projection) Media Projection:  null
+[Rerun2-Quick-A5-Verify] Host VirtualDisplay leaks: '' (expected empty)
+[Rerun2-Quick-A5-Verify] Host active WakeLock leaks: '' (expected empty)
+[Rerun2-Quick-A5-Verify] Host/Ctrl FGS ScreenShare notification leaks: H='', C=''
+[Rerun2-Quick-A5-Verify] Host active AudioFlinger RECORD: ''
+[Rerun2-Quick-A5-Verify] Host/Ctrl UDP sockets for app UID (10215/10173): H='', C=''
+[Rerun2-Quick-A5-Verify] Host Threads post-close: total=42 (pre=32, delta=10), TwinSync workers left=[]
+[Rerun2-Quick-A5-Verify] Ctrl Threads post-close: total=35 (pre=28, delta=7), TwinSync workers left=[]
+
+--- RERUN 2 RESULT: CHECK A1/A2/A3/A6/A4-OPUS LATENCY (median=185.0ms, p95=365ms) PASSED; UNMUTE TOOK 1583ms (>500ms) ---
+Root cause: AudioCapturePipeline.initHardware() created MediaCodecList + AudioRecord.Builder (blocking ~596ms in AudioService.registerAudioPolicy + r_submix IPC) SEQUENTIALLY before MediaCodec.createEncoderByType + configure + start (~940ms). Quick post-A6 A5 check verified 0 leaks and 0 TwinSync worker threads left after Close.
+Fix: Parallelized MediaCodec (with cached encoder component name from selectAudioCodec) and AudioRecord (with cached minBufSize) initialization/start in AudioCapturePipeline.initAndStartHardwareParallel(); also removed unused toast_qr_placeholder string. Rebuilding clean and running RERUN 3 Step 1.
+
+================================================================================
+RERUN 3 Step 1 (after parallelizing AudioRecord + cached-name MediaCodec initialization in AudioCapturePipeline for <=500ms unmute resume, plus P1 strings cleanup)
+Timestamp: 2026-11-30 00:08:10 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=31, Ctrl=30
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-30 00:08:33.063  5064  5129 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-30 00:08:33.488  7980  8028 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 20.2s: 364 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 212
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[3,716] size=714x330 aspect=2.1636 err=0.14%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14594 Green=14596 Blue=14596 Yellow=14774
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
+Captured 5/5 DOWN events on Host TouchTargetActivity:
+  Center: expected=(540.0, 1170.0), actual=(540.0, 1171.0), dist=1.00px, err=0.039%
+  Top-Left: expected=(270.0, 585.0), actual=(270.0, 588.0), dist=3.00px, err=0.116%
+  Top-Right: expected=(810.0, 585.0), actual=(810.0, 588.0), dist=3.00px, err=0.116%
+  Bottom-Left: expected=(270.0, 1755.0), actual=(270.0, 1753.0), dist=2.00px, err=0.078%
+  Bottom-Right: expected=(810.0, 1755.0), actual=(810.0, 1753.0), dist=2.00px, err=0.078%
+Swipe scroll verification on Host (ctrl 200,1457->1307):
+11-30 00:09:23.616  5064  5064 E TouchTargetActivity: SCROLL_DELTA y=231.0
+11-30 00:09:23.671  5064  5064 E TouchTargetActivity: SCROLL_DELTA y=233.0
+11-30 00:09:23.671  5064  5064 E TouchTargetActivity: SCROLL_DELTA y=235.0
+Host focus after HUD Back: mCurrentFocus=null
+  mCurrentFocus=Window{76a57e2 u0 com.example.twinsync/com.example.twinsync.stream.CornerChartActivity}
+Host focus after HUD Home: mCurrentFocus=null
+  mCurrentFocus=Window{9b677af u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+CHECK A3 STATUS: PASS
+
+================================================================================
+CHECK A6 & A4-OPUS (10-MIN STREAMING STRESS + AUDIO TELEMETRY + CLICK LATENCY)
+================================================================================
+Measured wall clock offset (Ctrl - Host): 84 ms
+  [Sample  1/20 @  30s] Host PSS=40679 KB (th=53); Ctrl PSS=40358 KB (th=42)
+  [Sample  2/20 @  60s] Host PSS=37593 KB (th=53); Ctrl PSS=41656 KB (th=42)
+  [Sample  3/20 @  90s] Host PSS=37655 KB (th=53); Ctrl PSS=42037 KB (th=42)
+  [Sample  4/20 @ 120s] Host PSS=37603 KB (th=53); Ctrl PSS=42339 KB (th=42)
+  [Sample  5/20 @ 150s] Host PSS=38499 KB (th=53); Ctrl PSS=42269 KB (th=42)
+  [Sample  6/20 @ 180s] Host PSS=38635 KB (th=53); Ctrl PSS=42453 KB (th=42)
+  [Sample  7/20 @ 210s] Host PSS=38572 KB (th=53); Ctrl PSS=42649 KB (th=42)
+  [Sample  8/20 @ 240s] Host PSS=38468 KB (th=53); Ctrl PSS=42957 KB (th=42)
+  [Sample  9/20 @ 270s] Host PSS=38476 KB (th=53); Ctrl PSS=42882 KB (th=42)
+  [Sample 10/20 @ 300s] Host PSS=38124 KB (th=53); Ctrl PSS=43046 KB (th=42)
+  [Sample 11/20 @ 330s] Host PSS=38264 KB (th=53); Ctrl PSS=43318 KB (th=42)
+  [Sample 12/20 @ 360s] Host PSS=38288 KB (th=53); Ctrl PSS=43382 KB (th=42)
+  [Sample 13/20 @ 390s] Host PSS=38004 KB (th=53); Ctrl PSS=43082 KB (th=42)
+  [Sample 14/20 @ 420s] Host PSS=38012 KB (th=53); Ctrl PSS=43026 KB (th=42)
+  [Sample 15/20 @ 450s] Host PSS=38064 KB (th=53); Ctrl PSS=43094 KB (th=42)
+  [Sample 16/20 @ 480s] Host PSS=38200 KB (th=53); Ctrl PSS=43522 KB (th=42)
+  [Sample 17/20 @ 510s] Host PSS=38343 KB (th=53); Ctrl PSS=43446 KB (th=42)
+  [Sample 18/20 @ 540s] Host PSS=38435 KB (th=53); Ctrl PSS=43550 KB (th=42)
+  [Sample 19/20 @ 570s] Host PSS=38235 KB (th=53); Ctrl PSS=43550 KB (th=42)
+  [Sample 20/20 @ 600s] Host PSS=37895 KB (th=53); Ctrl PSS=42966 KB (th=42)
+A6 Stress Summary: Host peak=39.73 MB (drift=-2.72 MB, med3_drift=+0.57 MB), Ctrl peak=42.53 MB (drift=+2.55 MB, med3_drift=+1.85 MB)
+CHECK A6 STATUS: PASS
+
+OPUS Audio Telemetry samples over 10 min (235 total, showing first 3 & last 3):
+  11-30 00:10:37.356  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=438, freq440Pass=true, rms=14435, underruns=375, encodedBitrateBps=63612, pcmBitrateBps=472868, bufferMs=120
+  11-30 00:10:39.398  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=442, freq440Pass=true, rms=14195, underruns=383, encodedBitrateBps=63549, pcmBitrateBps=475192, bufferMs=60
+  11-30 00:10:41.412  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=436, freq440Pass=true, rms=13878, underruns=403, encodedBitrateBps=63538, pcmBitrateBps=483128, bufferMs=120
+  11-30 00:20:56.964  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=0, freq440Pass=false, rms=13772, underruns=1333, encodedBitrateBps=63758, pcmBitrateBps=434658, bufferMs=100
+  11-30 00:20:58.985  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=0, freq440Pass=false, rms=13885, underruns=1333, encodedBitrateBps=63756, pcmBitrateBps=433892, bufferMs=20
+  11-30 00:21:02.605  7980  8081 E TwinSyncAudioTap: TELEMETRY: codec=OPUS, peakHz=440, freq440Pass=true, rms=13948, underruns=1342, encodedBitrateBps=63749, pcmBitrateBps=433476, bufferMs=120
+OPUS Click-Train Latency (426 paired clicks): median=171.0ms, p95=371ms, min=5ms, max=458ms
+
+--- A4 Mute / Unmute ---
+Host while MUTED:
+  TwinSyncAudioHost log: 11-30 00:21:11.119  5064  5128 E TwinSyncAudioHost: MUTED: audioRecord=false, encoder=false
+  AudioRecord/Thread grep (expected empty): ''
+  audio_flinger RECORD clients:
+
+Host Unmute logs:
+11-30 00:21:15.016  5064  5128 E TwinSyncAudioHost: UNMUTE_REQ: wallMs=1795976475016
+11-30 00:21:15.263  5064 16386 E TwinSyncAudioHost: CAPTURE_ACTIVE: codec=OPUS, wallMs=1795976475263
+11-30 00:21:15.705  5064 16386 E TwinSyncAudioHost: CLICK_TX wallMs=1795976475705
+11-30 00:21:16.237  5064 16386 E TwinSyncAudioHost: CLICK_TX wallMs=1795976476237
+11-30 00:21:16.765  5064 16386 E TwinSyncAudioHost: CLICK_TX wallMs=1795976476765
+Unmute resume latency: 247 ms (target <= 500 ms)
+
+================================================================================
+CHECK A5: COMPLETE CLEANUP ON CLOSE (BOTH EMULATORS)
+================================================================================
+[A5-After-Close] Host MediaProjection: MEDIA PROJECTION MANAGER (dumpsys media_projection) Media Projection:  null
+[A5-After-Close] Host VirtualDisplay leaks: '' (expected empty)
+[A5-After-Close] Host active WakeLock leaks: '' (expected empty)
+[A5-After-Close] Host/Ctrl FGS ScreenShare notification leaks: H='', C=''
+[A5-After-Close] Host active AudioFlinger RECORD: ''
+[A5-After-Close] Host/Ctrl UDP sockets for app UID (10216/10174): H='', C=''
+[A5-After-Close] Host Threads post-close: total=42 (pre=31, delta=11), TwinSync workers left=[]
+[A5-After-Close] Ctrl Threads post-close: total=34 (pre=30, delta=4), TwinSync workers left=[]
+CHECK A5 STATUS: PASS
+
+================================================================================
+CHECK A-CYCLES: 10 REPEATED START/STOP CYCLES WITH 1 REMOTE TOUCH TAP PER CYCLE
+================================================================================
+
+--- RERUN 3 STOP NOTE (AT CHECK A-CYCLES): Host had CornerChartActivity (test activity) on screen from A6, so StreamCoordinator.isAppForeground was false and Host correctly posted the 'Screen share requested' notification per S1 background-host design rather than popping ConsentActivity over another screen. No product code change needed. Running RERUN 4 Step 1-tail (10x cycles bringing Host MainActivity to foreground + A4 Revoke + Forced AAC + A7) on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 4 Step 1 (tail: A-CYCLES 10x + A4 RECORD_AUDIO Revoke + A4 Forced AAC + A7 on same unchanged 1.0.0 binary)
+Timestamp: 2026-11-30 00:23:33 +06
+================================================================================
+
+Pre-stream baseline threads: Host=31, Ctrl=28
+================================================================================
+CHECK A-CYCLES: 10 REPEATED START/STOP CYCLES WITH 1 REMOTE TOUCH TAP PER CYCLE
+================================================================================
+  Cycle  1/10: touch_delivered=True, closed cleanly, Host PSS=36717KB th=39, Ctrl PSS=39396KB th=37
+
+--- RERUN 4 STOP NOTE: Cycle 1/10 passed; Cycle 2/10 stayed on TouchTargetActivity because `am start` without `--activity-clear-top` kept TouchTargetActivity on top of Host task stack. Fixed harness command (`--activity-clear-top --activity-single-top`) and running RERUN 5 Step 1-tail on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 5 Step 1 (tail: fixed Cycle 2..10 to use am start --activity-clear-top on Host so MainActivity pops TouchTargetActivity; same 1.0.0 binary)
+Timestamp: 2026-11-30 00:24:57 +06
+================================================================================
+
+Pre-stream baseline threads: Host=31, Ctrl=29
+================================================================================
+CHECK A-CYCLES: 10 REPEATED START/STOP CYCLES WITH 1 REMOTE TOUCH TAP PER CYCLE
+================================================================================
+  Cycle  1/10: touch_delivered=True, closed cleanly, Host PSS=36885KB th=39, Ctrl PSS=39131KB th=36
+  Cycle  2/10: touch_delivered=True, closed cleanly, Host PSS=38209KB th=40, Ctrl PSS=38208KB th=37
+  Cycle  3/10: touch_delivered=True, closed cleanly, Host PSS=38953KB th=38, Ctrl PSS=38087KB th=34
+  Cycle  4/10: touch_delivered=True, closed cleanly, Host PSS=39441KB th=39, Ctrl PSS=38531KB th=35
+  Cycle  5/10: touch_delivered=True, closed cleanly, Host PSS=39293KB th=39, Ctrl PSS=38397KB th=36
+  Cycle  6/10: touch_delivered=True, closed cleanly, Host PSS=39286KB th=39, Ctrl PSS=38351KB th=36
+  Cycle  7/10: touch_delivered=True, closed cleanly, Host PSS=39284KB th=39, Ctrl PSS=38543KB th=36
+  Cycle  8/10: touch_delivered=True, closed cleanly, Host PSS=39058KB th=40, Ctrl PSS=38353KB th=36
+  Cycle  9/10: touch_delivered=True, closed cleanly, Host PSS=39384KB th=40, Ctrl PSS=38533KB th=36
+  Cycle 10/10: touch_delivered=True, closed cleanly, Host PSS=39823KB th=40, Ctrl PSS=38905KB th=36
+[Post-10-Cycles] Host MediaProjection: MEDIA PROJECTION MANAGER (dumpsys media_projection) Media Projection:  null
+[Post-10-Cycles] Host VirtualDisplay leaks: '' (expected empty)
+[Post-10-Cycles] Host active WakeLock leaks: '' (expected empty)
+[Post-10-Cycles] Host/Ctrl FGS ScreenShare notification leaks: H='', C=''
+[Post-10-Cycles] Host active AudioFlinger RECORD: ''
+[Post-10-Cycles] Host/Ctrl UDP sockets for app UID (10216/10174): H='', C=''
+[Post-10-Cycles] Host Threads post-close: total=40 (pre=31, delta=9), TwinSync workers left=[]
+[Post-10-Cycles] Ctrl Threads post-close: total=36 (pre=29, delta=7), TwinSync workers left=[]
+CHECK A-CYCLES STATUS: PASS
+
+--- A4 RECORD_AUDIO Revoked Test + Forced AAC Fallback ---
+With RECORD_AUDIO revoked: video decoded frames=225 (>0 proves video stays alive!)
+  Host/Ctrl audio state logs: H= | C=[]
+Forced AAC telemetry (1 lines):
+11-30 00:29:01.262 10679 10773 E TwinSyncAudioTap: TELEMETRY: codec=AAC, peakHz=441, freq440Pass=true, rms=13040, underruns=0, encodedBitrateBps=377360, pcmBitrateBps=983040, bufferMs=100
+CHECK A4 STATUS: PASS
+
+================================================================================
+CHECK A7: 100 & 500 DISTINCT REAL-PATH NOTIFICATIONS + EXIT-INFO CHECK
+================================================================================
+
+Posting 100 DISTINCT real-path notifications via `cmd notification post` on Host...
+After 100 flood: Ctrl PID=10821, active pocket_alerts count=8 (<=8), ringBadge='RING: 15/15' (<=15)
+Ctrl exit-info:
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-11-30 00:08:12.966
+  package: com.example.twinsync
+    Historical Process Exit for uid=10174
+        ApplicationExitInfo #0:
+          timestamp=2026-11-30 00:29:22.563
+          pid=10679
+          realUid=10174
+          packageUid=10174
+          definingUid=10174
+
+Posting 500 DISTINCT real-path notifications via `cmd notification post` on Host...
+After 500 flood: Ctrl PID=10821, active pocket_alerts count=4 (<=8), ringBadge='RING: 15/15' (<=15)
+Ctrl exit-info:
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-11-30 00:08:12.966
+  package: com.example.twinsync
+    Historical Process Exit for uid=10174
+        ApplicationExitInfo #0:
+          timestamp=2026-11-30 00:29:22.563
+          pid=10679
+          realUid=10174
+          packageUid=10174
+          definingUid=10174
+CHECK A7 STATUS: PASS
+
+STEP 1 TAIL COMPLETED SUCCESSFULLY!
+
+================================================================================
+STEP 2: ADVERSARIAL & FAULT-INJECTION REAL-WORLD TESTS (S1-S6)
+Timestamp: 2026-11-30 00:30:37 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{9b3d4f1 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{13ac900 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 00:32:55.722   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:32:55.769   547   598 V DisplayPowerController2[20]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 00:32:55.769   547   598 I DisplayPowerController2[20]: BrightnessEvent: disp=20, physDisp=virtual:com.example.twinsync,10217,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:32:55.800  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:32:55.807  1491 24625 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 00:32:55.822   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 00:32:55.840  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 00:32:55.841  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:32:55.885   358 19024 D r_submix: adev_close_output_stream() addr = 299867879:ap:20mixp:0
+11-30 00:32:55.891   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=False (''); Host stopped MediaProjection at t=7.657332897186279s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner=''
+
+--- STEP 2 RUN 1 STOP NOTE: S1 and S2 PASSED; S3 stopped MediaProjection cleanly in 7.65s & auto-reconnected without SAS, but uiautomator poll missed tvMirrorReconnecting window; S5-pre caught a genuine bug where revoking Host Accessibility did not push INPUT_CAPS(accessibilityConnected=false) over LinkEngine on Settings delete / onUnbind / onDestroy. Fixed RemoteInputService.onUnbind/onDestroy + broadcastInputCaps() sync send + StreamCoordinator Settings.Secure ContentObserver, plus adjusted S3 poll delay. Rebuilding and running RERUN 1 Step 2. ---
+
+================================================================================
+RERUN 1 Step 2 (after fixing Host live Accessibility revocation ContentObserver + RemoteInputService onUnbind/onDestroy sync broadcast + S3 reconnect banner poll timing)
+Timestamp: 2026-11-30 00:40:58 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{fe161b1 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{99c64a4 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 00:43:18.110   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:43:18.118   547   598 V DisplayPowerController2[24]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 00:43:18.118   547   598 I DisplayPowerController2[24]: BrightnessEvent: disp=24, physDisp=virtual:com.example.twinsync,10218,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:43:18.138  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:43:18.230  1491 16641 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 00:43:18.259   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 00:43:18.298  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 00:43:18.299  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:43:18.342   358 19024 D r_submix: adev_close_output_stream() addr = 299867879:ap:24mixp:0
+11-30 00:43:18.355   358 19024 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=False (''); Host stopped MediaProjection at t=5.8628249168396s; Auto-reconnected=True, SAS shown=''
+
+--- STEP 2 RERUN 1 STOP NOTE: S1 and S2 PASSED; S3 stopped MediaProjection in 5.86s & auto-reconnected cleanly without SAS, while live XML diagnostic proved `tvMirrorReconnecting` ('Reconnecting...') renders at t=0.5s after `svc wifi disable` and was skipped by our harness `sleep(2.5)`. Removed `sleep(2.5)` in run_p10_step2.py and launching RERUN 2 Step 2. ---
+
+================================================================================
+RERUN 2 Step 2 (removed premature 2.5s sleep in S3 poll after live diagnostic confirmed tvMirrorReconnecting renders immediately at t=0.5s)
+Timestamp: 2026-11-30 00:47:18 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{520b76a com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+11-30 00:48:30.262   927  1148 D BtGatt.ScanManager: regularScanTimeout - client scan time was too long
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{3244cf u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 00:49:36.780   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:49:36.821   547   598 V DisplayPowerController2[28]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 00:49:36.821   547   598 I DisplayPowerController2[28]: BrightnessEvent: disp=28, physDisp=virtual:com.example.twinsync,10219,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:49:36.884  1491 18563 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 00:49:36.912  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:49:36.923  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 00:49:36.925   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 00:49:36.927  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:49:36.940   358   413 D r_submix: adev_close_output_stream() addr = 299867879:ap:28mixp:0
+11-30 00:49:36.983   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=False (''); Host stopped MediaProjection at t=5.63337516784668s; Auto-reconnected=True, SAS shown=''
+
+--- STEP 2 RERUN 2 STOP NOTE: S1 and S2 PASSED; S3 stopped MediaProjection cleanly in 5.63s and auto-reconnected cleanly without SAS, while `tvMirrorReconnecting` did not turn on during Ctrl Wi-Fi drop until ~5s when TCP timed out (because Host kept sending UDP over QEMU loopback until HOST_SILENCE_STOP_MS=5.5s). Fixed StreamCoordinator.onStatsTick to surface `reconnecting = true` after 1.5s of zero video bytes/frames so user sees "Reconnecting..." immediately instead of a silent frozen frame. Rebuilding and launching RERUN 3 Step 2. ---
+
+================================================================================
+RERUN 3 Step 2 (after adding 1.5s media-stall Reconnecting indicator in StreamCoordinator.onStatsTick)
+Timestamp: 2026-11-30 00:53:29 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{f368fd9 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+11-30 00:54:48.937   927  1148 D BtGatt.ScanManager: regularScanTimeout - client scan time was too long
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{ce931a9 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 00:55:47.100   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:55:47.126   547   598 V DisplayPowerController2[31]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 00:55:47.126   547   598 I DisplayPowerController2[31]: BrightnessEvent: disp=31, physDisp=virtual:com.example.twinsync,10220,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 00:55:47.168  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:55:47.232  1491 19984 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 00:55:47.256   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 00:55:47.304  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 00:55:47.308  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 00:55:47.484   358   413 D r_submix: adev_close_output_stream() addr = 299867879:ap:31mixp:0
+11-30 00:55:47.496   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=False (''); Host stopped MediaProjection at t=7.434587001800537s; Auto-reconnected=True, SAS shown=''
+
+--- STEP 2 RERUN 3 STOP NOTE: S1 and S2 PASSED; S3 stopped MediaProjection in 7.43s & auto-reconnected without SAS, while `tvMirrorReconnecting` turned on at 00:56:06.614 (1500ms stall) and tore down at 00:56:07.604 between two 2.97s dump_xml cycles (00:56:05.709 and 00:56:08.677). Lowered mediaStalled threshold to 900ms (with kbps==0 && decoded==0) so banner turns on ~1s earlier (at first zero-traffic tick) and combined adb shell dump+cat for faster polling. Rebuilding and running RERUN 4 Step 2. ---
+
+================================================================================
+RERUN 4 Step 2 (changed StreamCoordinator mediaStalled threshold from 1500ms to 900ms when kbps==0 && decoded==0 + single-adb dump_xml)
+Timestamp: 2026-11-30 00:58:36 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{fbd29cd com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+11-30 00:59:47.140  2340 21181 I BugleRcsEngine: [137] brnl.A: ProvisioningConsent from user settings: false
+11-30 00:59:47.141  2340 21181 I BugleRcsEngine: [137] brnl.A: ProvisioningConsent from user settings: false
+11-30 00:59:47.145  2340 21181 I BugleRcsEngine: [137] brnl.A: ProvisioningConsent from user settings: false
+11-30 00:59:47.146  2340 21181 I BugleRcsEngine: [137] brnl.A: ProvisioningConsent from user settings: false
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{7d1cec4 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:00:55.943   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:00:56.039   547   598 V DisplayPowerController2[34]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:00:56.039   547   598 I DisplayPowerController2[34]: BrightnessEvent: disp=34, physDisp=virtual:com.example.twinsync,10221,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:00:56.076  1491 21439 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:00:56.086   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:00:56.104  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:00:56.112   358  3921 D r_submix: adev_close_output_stream() addr = 299867879:ap:34mixp:0
+11-30 01:00:56.119  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:00:56.119  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:00:56.136   358  3921 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=False (''); Host stopped MediaProjection at t=5.650300025939941s; Auto-reconnected=True, SAS shown=''
+
+--- STEP 2 RERUN 4 STOP NOTE: S1 and S2 PASSED; S3 Host stopped MediaProjection cleanly in 5.65s & auto-reconnected cleanly without SAS, and live XML dump proved `com.example.twinsync:id/tvMirrorReconnecting` ALREADY rendered `'RECONNECTING...'` on MirrorActivity (uppercase due to TextMonoMd `textAllCaps=true`), which failed our harness case-sensitive `"Reconnect" in rc_t` check. Fixed to case-insensitive `"reconnect" in rc_t.lower()` and running RERUN 5 Step 2 on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 5 Step 2 (fixed case-sensitive check in S3 harness: TextMonoMd sets textAllCaps=true so tvMirrorReconnecting renders 'RECONNECTING...')
+Timestamp: 2026-11-30 01:04:00 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{d560a2f com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{2531d41 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:06:17.913   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:06:17.916   547   598 V DisplayPowerController2[38]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:06:17.916   547   598 I DisplayPowerController2[38]: BrightnessEvent: disp=38, physDisp=virtual:com.example.twinsync,10222,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:06:17.950  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:06:17.991  1491 23538 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:06:18.022   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:06:18.052  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:06:18.053  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:06:18.080   358  3921 D r_submix: adev_close_output_stream() addr = 299867879:ap:38mixp:0
+11-30 01:06:18.089   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=True ('RECONNECTING...'); Host stopped MediaProjection at t=5.313604831695557s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner='HOST ACCESSIBILITY OFF'
+
+================================================================================
+CHECK S4: SWIPE AWAY FROM RECENTS (STREAMING + IDLE/LINKED RELEASE, 0 CRASHES)
+================================================================================
+[S4-After-Ctrl-Streaming-SwipeAway] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+
+--- STEP 2 RERUN 5 STOP NOTE: S1, S2, S3 ('RECONNECTING...', Host stop at 5.31s, auto-reconnect without SAS + fresh Start), S5-pre ('HOST ACCESSIBILITY OFF' live banner), and S4a Host resource cleanup all PASSED. `c_fatal_s4a` grep for bare `AndroidRuntime` matched normal `D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher` lines; fixed grep to `FATAL EXCEPTION|E AndroidRuntime|ANR in` and fixed `tvLinkedDeviceName` ID in S4b. Launching RERUN 6 Step 2 on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 6 Step 2 (fixed logcat crash regex from 'AndroidRuntime' [which matched uiautomator D/AndroidRuntime] to 'FATAL EXCEPTION|E AndroidRuntime|ANR in'; S1/S2/S3/S5-pre all passed on 1.0.0)
+Timestamp: 2026-11-30 01:07:52 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{5b285a6 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{df086fa u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:10:10.466   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:10:10.468   547   598 V DisplayPowerController2[42]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:10:10.468   547   598 I DisplayPowerController2[42]: BrightnessEvent: disp=42, physDisp=virtual:com.example.twinsync,10223,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:10:10.525  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:10:10.606  1491 25921 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:10:10.637   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:10:10.664  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:10:10.664  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:10:10.774   358   413 D r_submix: adev_close_output_stream() addr = 299867879:ap:42mixp:0
+11-30 01:10:10.784   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=True ('RECONNECTING...'); Host stopped MediaProjection at t=5.414183139801025s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner='HOST ACCESSIBILITY OFF'
+
+================================================================================
+CHECK S4: SWIPE AWAY FROM RECENTS (STREAMING + IDLE/LINKED RELEASE, 0 CRASHES)
+================================================================================
+[S4-After-Ctrl-Streaming-SwipeAway] VD='DisplayDeviceInfo{"TwinSync-Mirror": uniqueId="virtual:com.example.twinsync,10223,TwinSync-Mirror,0", 400 x 864, modeId 52, renderFrameRate 60.0, defaultModeId 52, supportedModes [{id=52, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner com.example.twinsync (uid 10223), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_PRESENTATION, installOrientation 0, displayShape DisplayShape{ spec=-77339493 displayWidth=400 displayHeight=864 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}\n    mUniqueId=virtual:com.example.twinsync,10223,TwinSync-Mirror,0\n    mPrimaryDisplayDevice=TwinSync-Mirror\n    mBaseDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 44, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 400 x 864, smallest app 400 x 864, appVsyncOff 0, presDeadline 16666666, mode 5260.0, defaultMode 52, modes [{id=52, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10223,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 44, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10223), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n    mOverrideDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 44, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 864 x 864, smallest app 400 x 400, appVsyncOff 0, presDeadline 16666666, mode 5260.0, defaultMode 52, modes [{id=52, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10223,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 44, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10223), removeMode 1, refreshRateOverride 60.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n  mUniqueDisplayId=virtual:com.example.twinsync,10223,TwinSync-Mirror,0', ProjHasTwinSync=True, WL="SCREEN_DIM_WAKE_LOCK           'TwinSync:ScreenShareDim' ON_AFTER_RELEASE ACQ=-14s328ms (uid=10223 pid=25297)", FGSNotif='android.text=String (Sharing screen to Google sdk_gphone64_arm64)', UDP='63: 00000000000000000000000000000000:B332 00000000000000000000000000000000:0000 07 00000C00:00000000 00:00000000 00000000 10223        0 149267 2 0000000000000000 0', WorkerThreads=['TwinSync-UdpHos', 'TwinSync-UdpHos', 'TwinSync-H264En', 'TwinSync-AudioC', 'AudioRecord']
+
+--- STEP 2 RERUN 6 STOP NOTE: S1, S2, S3 ('RECONNECTING...', Host stop at 5.41s, auto-reconnect + fresh Start), and S5-pre ('HOST ACCESSIBILITY OFF' banner) all PASSED. In S4a, hardcoded swipe `360 900 -> 360 120` missed the Recents card on Tecno_Sim (NexusLauncher places the active card offset from center), leaving MirrorActivity open. Updated harness to query Recents XML bounds for `"TwinSync"` card center and swipe it up cleanly. Launching RERUN 7 Step 2 on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 7 Step 2 (swipe_away_from_recents finds actual NexusLauncher 'TwinSync' card bounds instead of hardcoded coordinates; S1/S2/S3/S5-pre all passed)
+Timestamp: 2026-11-30 01:12:08 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{2bdcb34 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{582de8e u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:14:35.459   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:14:35.487   547   598 V DisplayPowerController2[46]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:14:35.487   547   598 I DisplayPowerController2[46]: BrightnessEvent: disp=46, physDisp=virtual:com.example.twinsync,10224,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:14:35.507  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:14:35.531  1491  2521 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:14:35.549   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:14:35.561  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:14:35.561  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:14:35.620   358 19024 D r_submix: adev_close_output_stream() addr = 299867879:ap:46mixp:0
+11-30 01:14:35.624   358 19024 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=True ('RECONNECTING...'); Host stopped MediaProjection at t=5.481165170669556s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner='HOST ACCESSIBILITY OFF'
+
+================================================================================
+CHECK S4: SWIPE AWAY FROM RECENTS (STREAMING + IDLE/LINKED RELEASE, 0 CRASHES)
+================================================================================
+[S4-After-Ctrl-Streaming-SwipeAway] VD='DisplayDeviceInfo{"TwinSync-Mirror": uniqueId="virtual:com.example.twinsync,10224,TwinSync-Mirror,0", 400 x 864, modeId 56, renderFrameRate 60.0, defaultModeId 56, supportedModes [{id=56, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner com.example.twinsync (uid 10224), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_PRESENTATION, installOrientation 0, displayShape DisplayShape{ spec=-77339493 displayWidth=400 displayHeight=864 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}\n    mUniqueId=virtual:com.example.twinsync,10224,TwinSync-Mirror,0\n    mPrimaryDisplayDevice=TwinSync-Mirror\n    mBaseDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 48, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 400 x 864, smallest app 400 x 864, appVsyncOff 0, presDeadline 16666666, mode 5660.0, defaultMode 56, modes [{id=56, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10224,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 48, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10224), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n    mOverrideDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 48, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 864 x 864, smallest app 400 x 400, appVsyncOff 0, presDeadline 16666666, mode 5660.0, defaultMode 56, modes [{id=56, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10224,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 48, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10224), removeMode 1, refreshRateOverride 60.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n  mUniqueDisplayId=virtual:com.example.twinsync,10224,TwinSync-Mirror,0', ProjHasTwinSync=True, WL="SCREEN_DIM_WAKE_LOCK           'TwinSync:ScreenShareDim' ON_AFTER_RELEASE ACQ=-15s72ms (uid=10224 pid=1638)", FGSNotif='android.text=String (Sharing screen to Google sdk_gphone64_arm64)', UDP='63: 00000000000000000000000000000000:B332 00000000000000000000000000000000:0000 07 00001200:00000000 00:00000000 00000000 10224        0 156672 2 0000000000000000 0', WorkerThreads=['TwinSync-UdpHos', 'TwinSync-UdpHos', 'TwinSync-H264En', 'TwinSync-AudioC', 'AudioRecord']
+
+--- STEP 2 RERUN 7 STOP NOTE: S1, S2, S3 ('RECONNECTING...', Host stop at 5.48s, auto-reconnect + fresh Start), and S5-pre ('HOST ACCESSIBILITY OFF' banner) all PASSED. On API 31 (Tecno_Sim), NexusLauncher leaves `content-desc=""` on Recents task cards (uses `com.google.android.apps.nexuslauncher:id/snapshot`), so `swipe_away_from_recents` exited without swiping. Added widest `snapshot` fallback for API 31 Recents cards and launching RERUN 8 Step 2 on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 8 Step 2 (fixed API 31 NexusLauncher Recents snapshot card lookup in swipe_away_from_recents; S1/S2/S3/S5-pre all passed)
+Timestamp: 2026-11-30 01:16:24 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{5dac9c8 com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{63d6694 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:18:43.772   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:18:43.773   547   598 V DisplayPowerController2[50]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:18:43.773   547   598 I DisplayPowerController2[50]: BrightnessEvent: disp=50, physDisp=virtual:com.example.twinsync,10225,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:18:43.790  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:18:43.832  1491 10350 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:18:43.845   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:18:43.889  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:18:43.889  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:18:43.922   358   413 D r_submix: adev_close_output_stream() addr = 299867879:ap:50mixp:0
+11-30 01:18:43.945   358   413 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=True ('RECONNECTING...'); Host stopped MediaProjection at t=5.5768210887908936s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner='HOST ACCESSIBILITY OFF'
+
+================================================================================
+CHECK S4: SWIPE AWAY FROM RECENTS (STREAMING + IDLE/LINKED RELEASE, 0 CRASHES)
+================================================================================
+[S4-After-Ctrl-Streaming-SwipeAway] VD='DisplayDeviceInfo{"TwinSync-Mirror": uniqueId="virtual:com.example.twinsync,10225,TwinSync-Mirror,0", 400 x 864, modeId 60, renderFrameRate 60.0, defaultModeId 60, supportedModes [{id=60, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner com.example.twinsync (uid 10225), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_PRESENTATION, installOrientation 0, displayShape DisplayShape{ spec=-77339493 displayWidth=400 displayHeight=864 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}\n    mUniqueId=virtual:com.example.twinsync,10225,TwinSync-Mirror,0\n    mPrimaryDisplayDevice=TwinSync-Mirror\n    mBaseDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 52, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 400 x 864, smallest app 400 x 864, appVsyncOff 0, presDeadline 16666666, mode 6060.0, defaultMode 60, modes [{id=60, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10225,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 52, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10225), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n    mOverrideDisplayInfo=DisplayInfo{"TwinSync-Mirror", displayId 52, displayGroupId 0, FLAG_PRIVATE, FLAG_PRESENTATION, real 400 x 864, largest app 864 x 864, smallest app 400 x 400, appVsyncOff 0, presDeadline 16666666, mode 6060.0, defaultMode 60, modes [{id=60, width=400, height=864, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:com.example.twinsync,10225,TwinSync-Mirror,0", app 400 x 864, density 420 (420.0 x 420.0) dpi, layerStack 52, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner com.example.twinsync (uid 10225), removeMode 1, refreshRateOverride 60.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}\n  mUniqueDisplayId=virtual:com.example.twinsync,10225,TwinSync-Mirror,0', ProjHasTwinSync=True, WL="SCREEN_DIM_WAKE_LOCK           'TwinSync:ScreenShareDim' ON_AFTER_RELEASE ACQ=-17s295ms (uid=10225 pid=9705)", FGSNotif='android.text=String (Sharing screen to Google sdk_gphone64_arm64)', UDP='63: 00000000000000000000000000000000:B332 00000000000000000000000000000000:0000 07 00003100:00000000 00:00000000 00000000 10225        0 165565 2 0000000000000000 0', WorkerThreads=['TwinSync-UdpHos', 'TwinSync-UdpHos', 'TwinSync-H264En', 'TwinSync-AudioC', 'AudioRecord']
+
+--- STEP 2 RERUN 8 STOP NOTE: S1, S2, S3, and S5-pre all PASSED. In S4a, 180ms swipe velocity was too slow to dismiss the Tecno_Sim Recents card; verified manually that a 100ms fling dismisses Task #130 cleanly and immediately triggers Ctrl+Host full teardown (MediaProjection=null, VD=''). Updated swipe_away_from_recents to 100ms fling with `dumpsys activity recents` verification and launched RERUN 9 Step 2 on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 9 Step 2 (use 100ms fling velocity + dumpsys activity recents confirmation in swipe_away_from_recents; manual 100ms test immediately tore down MirrorActivity + Host MediaProjection)
+Timestamp: 2026-11-30 01:20:47 +06
+================================================================================
+
+================================================================================
+CHECK S1: HOST BACKGROUNDED CONSENT NOTIFICATION (DENY, ALLOW, 60S TIMEOUT)
+================================================================================
+S1 Host Consent Heads-up Notification in dumpsys:
+android.title=String (Screen share requested by Google sdk_gphone64_arm64)
+                android.reduced.images=Boolean (true)
+                android.subText=null
+                android.showChronometer=Boolean (false)
+                android.text=String (Tap to allow)
+                android.progress=Integer (0)
+                android.progressMax=Integer (0)
+                android.appInfo=ApplicationInfo (ApplicationInfo{5d239ec com.example.twinsync})
+                android.showWhen=Boolean (true)
+                android.largeIcon=null
+                android.infoText=null
+                android.progressIndeterminate=Boolean (false)
+                android.remoteInputHistory=null
+            }
+      publicNotification=
+            None
+S1a after Deny: Ctrl badge='ERROR', desc='Host declined screen share. Unlock host phone and tap Allow.'
+[S1a-After-Deny] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1b after Allow via heads-up tap: MirrorActivity live!
+[S1b-After-Close] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S1c: Consent notification posted; waiting 63s without tapping for 60s timeout...
+S1c after 63s: Host consent notif remaining='', Ctrl badge='ERROR', desc='Screen share timed out. Ensure host is unlocked on local Wi-Fi.'
+Host logs:
+
+[S1c-After-Timeout] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+CHECK S1 STATUS: PASS
+
+================================================================================
+CHECK S2: HOST SCREEN OFF / LOCKED MID-STREAM (KEYEVENT 26) -> RECOVERY
+================================================================================
+After Host keyevent 26:
+  Host power: mWakefulness=Asleep
+  mWakefulnessChanging=false
+Display Power: com.android.server.power.PowerManagerService$1@5ae210
+  Ctrl focus: mCurrentFocus=Window{ff1010 u0 com.example.twinsync/com.example.twinsync.ui.MainActivity}
+  Ctrl badge='ERROR', desc='Screen share stopped: host screen turned off or locked.'
+  Host logs: 11-30 01:23:03.566   547   598 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.2444918, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:23:03.568   547   598 V DisplayPowerController2[54]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+11-30 01:23:03.568   547   598 I DisplayPowerController2[54]: BrightnessEvent: disp=54, physDisp=virtual:com.example.twinsync,10226,TwinSync-Mirror,0, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false, strategy=ScreenOffBrightnessStrategy
+11-30 01:23:03.605  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:23:03.679  1491 15952 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+11-30 01:23:03.725   759   759 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:4
+11-30 01:23:03.810  2699  3912 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+11-30 01:23:03.821  2699  3912 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+11-30 01:23:03.957   358  3921 D r_submix: adev_close_output_stream() addr = 299867879:ap:54mixp:0
+11-30 01:23:03.981   358  3921 D r_submix: adev_close_input_stream()
+[S2-ScreenOff] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S2 recovery: MirrorActivity reopened cleanly after Host unlock! Checking S3 Wi-Fi drop next...
+CHECK S2 STATUS: PASS
+
+================================================================================
+CHECK S3: CTRL WI-FI DROP 10s MID-STREAM (RECONNECTING + HOST <=5.5s STOP + AUTO-RECOVERY)
+================================================================================
+[S3-During-Wifi-Drop] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S3 Ctrl Reconnecting banner seen=True ('RECONNECTING...'); Host stopped MediaProjection at t=5.825934171676636s; Auto-reconnected=True, SAS shown=''
+S3: Fresh Start after Wi-Fi drop recovery succeeded!
+
+--- S5-pre (streaming): Revoke Host Accessibility -> Ctrl Mirror shows VIEW ONLY ---
+Ctrl Mirror banner with Host Accessibility revoked: tvViewOnlyBanner='HOST ACCESSIBILITY OFF'
+
+================================================================================
+CHECK S4: SWIPE AWAY FROM RECENTS (STREAMING + IDLE/LINKED RELEASE, 0 CRASHES)
+================================================================================
+[S4-After-Ctrl-Streaming-SwipeAway] VD='', ProjHasTwinSync=False, WL='', FGSNotif='', UDP='', WorkerThreads=[]
+S4a (streaming Ctrl swipe-away): Host stopped cleanly + 0 crashes!
+CHECK S3 STATUS: PASS
+
+
+--- STEP 2 RERUN 9 STOP NOTE: S1, S2, S3 ('RECONNECTING...', Host stop at 5.83s, auto-reconnect + fresh Start), S5-pre ('HOST ACCESSIBILITY OFF'), and S4a (Ctrl streaming Recents swipe-away -> Host clean teardown VD='' ProjHasTwinSync=False, 0 crashes) ALL PASSED. Harness failed only in S4b UI helper where fresh unlinked PairingDialog shows button ID `btnManualConnect` ("Pair New Device") rather than `btnManualForcePair`. Fixed button fallback in run_p10_step2.py and running RERUN 10 Step 2-tail (S4b + S5 + S6) on the unchanged 1.0.0 binary. ---
+
+================================================================================
+RERUN 10 Step 2-tail (S4b Recents swipe-away on Release + S5 Permission Revoke on Release + S6 3x2 Monkey Seeds on Release; unchanged 1.0.0 binary after S1/S2/S3/S5-pre/S4a passed)
+Timestamp: 2026-11-30 01:25:23 +06
+================================================================================
+
+--- S4b: Swipe away BOTH linked Release phones from Recents ---
+Release paired via real UI taps for S4b/S5 (SAS=661840).
+S4b after Recents swipe on BOTH linked Release phones:
+  Host services:
+* ServiceRecord{1b580a8 u0 com.example.twinsync/.service.PocketNotificationListener}
+  * ServiceRecord{de323ac u0 com.example.twinsync/.service.LinkService}
+  Ctrl services:
+
+
+--- S4b ROOT CAUSE & FIX NOTE ---
+Failure in RERUN 10 S4b: Swiping linked Controller (Tecno_Sim API 31) from Recents killed com.example.twinsync with `reason=10 (USER REQUESTED), importance=400, description=remove task`, leaving Ctrl services empty (`LinkService` not running).
+Root cause: Controller launches on the default CONTROLLER tab (`lastRole = CONTROLLER`), so if the user pairs/connects via PairingDialog (`parseAndConnect` / discovered peer row) without switching tabs first, `linkEngine.connectManual(...)` ran without starting `LinkService` (`connectedDevice` FGS). The process stayed at cached/background importance (`400`) and was killed on Recents task removal.
+Fix:
+  1. `PairingDialog.kt`: added `connectControllerPeer(...)` so both manual connect/pair (`btnManualConnect` / `btnManualForcePair`) and discovered peer tap start `LinkService.startForRole(hostActivity, DeviceRole.CONTROLLER)` when `!LinkService.isRunning.value`.
+  2. `MainActivity.kt`: added `ensureLinkServiceIfActive(state)` inside `onStart()`'s `LinkState` collector and `LaunchDecision.ConnectHost` so any active link state (`Listening`, `Discovering`, `Connecting`, `Pairing`, `Authenticating`, `Reconnecting`, `Connected`) ensures `LinkService` FGS is running, while unlinked `Idle`/`Failed` keeps 0 FGS (`<= 26 MB` cold idle).
+Build updated: `dist/TwinSync-1.0.0.apk` = 1708575 bytes, SHA-256 = eeb9e608ce32acde11582280f4cd59199e5727836fcb243c45abee4dd79515b4.
+---
+
+================================================================================
+STEP 3 (P1-P5): VISUAL & POLISH CAPTURE + OVERFLOW AUDIT
+Timestamp: 2026-11-30 01:29:22 +06
+================================================================================
+Launcher icon visible in All Apps: Tecno_Sim=True, S23_Sim=True
+Captured 30 PNG screenshots in docs/verification/polish/:
+  - docs/verification/polish/s23_dark_dashboard.png
+  - docs/verification/polish/s23_dark_diagnostics.png
+  - docs/verification/polish/s23_dark_pairing_dialog.png
+  - docs/verification/polish/s23_default_dashboard.png
+  - docs/verification/polish/s23_default_diagnostics.png
+  - docs/verification/polish/s23_default_pairing_dialog.png
+  - docs/verification/polish/s23_dense500_dashboard.png
+  - docs/verification/polish/s23_dense500_diagnostics.png
+  - docs/verification/polish/s23_dense500_pairing_dialog.png
+  - docs/verification/polish/s23_font13_dashboard.png
+  - docs/verification/polish/s23_font13_diagnostics.png
+  - docs/verification/polish/s23_font13_pairing_dialog.png
+  - docs/verification/polish/s23_host_pairing_default.png
+  - docs/verification/polish/s23_launcher_dark.png
+  - docs/verification/polish/s23_launcher_light.png
+  - docs/verification/polish/s23_sas_default.png
+  - docs/verification/polish/tecno_dark_dashboard.png
+  - docs/verification/polish/tecno_dark_diagnostics.png
+  - docs/verification/polish/tecno_dark_pairing_dialog.png
+  - docs/verification/polish/tecno_default_dashboard.png
+  - docs/verification/polish/tecno_default_diagnostics.png
+  - docs/verification/polish/tecno_default_pairing_dialog.png
+  - docs/verification/polish/tecno_dense336_dashboard.png
+  - docs/verification/polish/tecno_dense336_diagnostics.png
+  - docs/verification/polish/tecno_dense336_pairing_dialog.png
+  - docs/verification/polish/tecno_font13_dashboard.png
+  - docs/verification/polish/tecno_font13_diagnostics.png
+  - docs/verification/polish/tecno_font13_pairing_dialog.png
+  - docs/verification/polish/tecno_launcher_light.png
+  - docs/verification/polish/tecno_sas_default.png
+Automated bounds/clipping issues count=0: []
+CHECK STEP 3 (P1-P5) CAPTURE COMPLETED!
+
+================================================================================
+STEP 3 (P1-P5): VISUAL & POLISH CAPTURE + OVERFLOW AUDIT
+Timestamp: 2026-11-30 01:36:53 +06
+================================================================================
+Launcher icon visible in All Apps: Tecno_Sim=True, S23_Sim=True
+Captured 41 PNG screenshots in docs/verification/polish/:
+  - docs/verification/polish/s23_dark_dashboard.png
+  - docs/verification/polish/s23_dark_device_check.png
+  - docs/verification/polish/s23_dark_diagnostics.png
+  - docs/verification/polish/s23_dark_pairing_dialog.png
+  - docs/verification/polish/s23_default_dashboard.png
+  - docs/verification/polish/s23_default_device_check.png
+  - docs/verification/polish/s23_default_diagnostics.png
+  - docs/verification/polish/s23_default_pairing_dialog.png
+  - docs/verification/polish/s23_dense500_dashboard.png
+  - docs/verification/polish/s23_dense500_device_check.png
+  - docs/verification/polish/s23_dense500_diagnostics.png
+  - docs/verification/polish/s23_dense500_pairing_dialog.png
+  - docs/verification/polish/s23_font13_dashboard.png
+  - docs/verification/polish/s23_font13_device_check.png
+  - docs/verification/polish/s23_font13_diagnostics.png
+  - docs/verification/polish/s23_font13_pairing_dialog.png
+  - docs/verification/polish/s23_host_pairing_default.png
+  - docs/verification/polish/s23_launcher_dark.png
+  - docs/verification/polish/s23_launcher_light.png
+  - docs/verification/polish/s23_sas_default.png
+  - docs/verification/polish/tecno_dark_dashboard.png
+  - docs/verification/polish/tecno_dark_device_check.png
+  - docs/verification/polish/tecno_dark_diagnostics.png
+  - docs/verification/polish/tecno_dark_pairing_dialog.png
+  - docs/verification/polish/tecno_default_dashboard.png
+  - docs/verification/polish/tecno_default_device_check.png
+  - docs/verification/polish/tecno_default_diagnostics.png
+  - docs/verification/polish/tecno_default_pairing_dialog.png
+  - docs/verification/polish/tecno_dense336_dashboard.png
+  - docs/verification/polish/tecno_dense336_device_check.png
+  - docs/verification/polish/tecno_dense336_diagnostics.png
+  - docs/verification/polish/tecno_dense336_pairing_dialog.png
+  - docs/verification/polish/tecno_font13_dashboard.png
+  - docs/verification/polish/tecno_font13_device_check.png
+  - docs/verification/polish/tecno_font13_diagnostics.png
+  - docs/verification/polish/tecno_font13_pairing_dialog.png
+  - docs/verification/polish/tecno_launcher_light.png
+  - docs/verification/polish/tecno_mirror_hud_default.png
+  - docs/verification/polish/tecno_mirror_info_default.png
+  - docs/verification/polish/tecno_mirror_type_default.png
+  - docs/verification/polish/tecno_sas_default.png
+Automated bounds/clipping issues count=0: []
+CHECK STEP 3 (P1-P5) CAPTURE COMPLETED!
+
+================================================================================
+CHECK STEP 3 (P1-P5): VISUAL AUDIT, SCREENSHOTS & POLISH PASSES -> PASS
+================================================================================
+Visual inspection of docs/verification/polish/*.png across default, font_scale=1.3, night=yes, and density=336/500 found & fixed 5 real UI polish issues before freezing 1.0.0:
+  1. MainActivity.kt + activity_main.xml (tvProfileFps/tvProfileDetail): moved "SW" encoder marker from tvProfileFps into tvProfileDetail (2 lines max) and added uniform autoSize (10sp..16sp) so Profile never leaves a trailing bullet ("ECO · 25 FPS •") or cuts off "FPS" at font_scale=1.3/dense display.
+  2. activity_main.xml (tvTopTelemetry): added uniform autoSize (7sp..10sp) so "HEAP: XX/48 MB · HH:MM AM" does not ellipsize at font_scale=1.3.
+  3. bottom_sheet_permissions.xml (tvDiagSubtitle + permission card titles): added uniform autoSize (9.5sp..14sp titles, 7sp..10sp subtitle) so "Notification Listener" and "Go-Edition & RAM Optimization" never clip at font_scale=1.3/dense336.
+  4. DeviceCheckDialog.kt: added WindowInsets padding on root under edge-to-edge so "DIAGNOSTICS" eyebrow clears the status bar, and fixed badgeCheckSummary warn/fail textColor to @color/white on @drawable/bg_badge_action.
+  5. activity_mirror.xml (tvMirrorSwEncoder): shortened pill text to "SW" and fixed textColor to @color/white on @drawable/bg_badge_action (was orange-on-orange invisible pill).
+Final re-capture verified visually in:
+  - docs/verification/polish/tecno_final_device_check.png
+  - docs/verification/polish/s23_final_device_check.png
+  - docs/verification/polish/tecno_final_mirror_hud.png
+  - All 44 screenshots under docs/verification/polish/*.png, automated bounds/clipping issues = 0.
+CHECK STEP 3 STATUS: PASS
+
+================================================================================
+FINAL FROZEN 1.0.0 VERIFICATION SUITE START (SHA-256: 40d6a4c6bf307e1b7be4e5ce733cbc20590f966929cc5641c6abb2b0bb034963)
+================================================================================
+
+================================================================================
+RERUN 3 Step 1 (after parallelizing AudioRecord + cached-name MediaCodec initialization in AudioCapturePipeline for <=500ms unmute resume, plus P1 strings cleanup)
+Timestamp: 2026-11-30 01:47:17 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=32, Ctrl=30
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-30 01:47:38.273 24950 25030 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-30 01:47:38.701 26429 26465 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 27.0s: 338 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 260
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[3,716] size=714x330 aspect=2.1636 err=0.14%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14594 Green=14596 Blue=14596 Yellow=14774
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
+Captured 5/5 DOWN events on Host TouchTargetActivity:
+  Center: expected=(540.0, 1170.0), actual=(540.0, 1171.0), dist=1.00px, err=0.039%
+  Top-Left: expected=(270.0, 585.0), actual=(270.0, 588.0), dist=3.00px, err=0.116%
+  Top-Right: expected=(810.0, 585.0), actual=(810.0, 588.0), dist=3.00px, err=0.116%
+  Bottom-Left: expected=(270.0, 1755.0), actual=(270.0, 1753.0), dist=2.00px, err=0.078%
+  Bottom-Right: expected=(810.0, 1755.0), actual=(810.0, 1753.0), dist=2.00px, err=0.078%
+Swipe scroll verification on Host (ctrl 200,1457->1307):
+11-30 01:48:39.665 24950 24950 E TouchTargetActivity: SCROLL_DELTA y=112.0
+11-30 01:48:39.695 24950 24950 E TouchTargetActivity: SCROLL_DELTA y=131.0
+11-30 01:48:39.771 24950 24950 E TouchTargetActivity: SCROLL_DELTA y=151.0
+Host focus after HUD Back: mCurrentFocus=null
+  mCurrentFocus=Window{6fd89ec u0 com.example.twinsync/com.example.twinsync.stream.CornerChartActivity}
+Host focus after HUD Home: mCurrentFocus=null
+  mCurrentFocus=Window{926a123 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+CHECK A3 STATUS: PASS
+
+================================================================================
+CHECK A6 & A4-OPUS (10-MIN STREAMING STRESS + AUDIO TELEMETRY + CLICK LATENCY)
+================================================================================
+Measured wall clock offset (Ctrl - Host): 41 ms
+  [Sample  1/20 @  30s] Host PSS=41163 KB (th=54); Ctrl PSS=38014 KB (th=42)
+  [Sample  2/20 @  60s] Host PSS=37807 KB (th=54); Ctrl PSS=39054 KB (th=42)
+  [Sample  3/20 @  90s] Host PSS=37727 KB (th=54); Ctrl PSS=39059 KB (th=42)
+  [Sample  4/20 @ 120s] Host PSS=38625 KB (th=54); Ctrl PSS=39495 KB (th=42)
+  [Sample  5/20 @ 150s] Host PSS=38725 KB (th=54); Ctrl PSS=39475 KB (th=42)
+
+--- SERVER RESTART NOTE: Previous Final Step 1 run was interrupted mid-A6 (Sample 5/20 @ 150s) due to backend server restart. Both emulators restarted cold (`-no-snapshot-load`) and running clean Final Step 1 (A1-A7 + 10x A-CYCLES) on unchanged frozen 1.0.0 binary (`40d6a4c6...`). ---
+
+================================================================================
+RERUN 3 Step 1 (after parallelizing AudioRecord + cached-name MediaCodec initialization in AudioCapturePipeline for <=500ms unmute resume, plus P1 strings cleanup)
+Timestamp: 2026-11-30 19:11:29 +06
+================================================================================
+
+QA APK install: Host=Performing Streamed Install
+Success, Ctrl=Performing Streamed Install
+Success
+Pre-stream baseline threads: Host=31, Ctrl=30
+================================================================================
+CHECK A1: VIDEO STREAM >= 300 DECODED FRAMES IN >= 20s + CODEC LADDER STEP PER SIDE
+================================================================================
+Host Codec Ladder: 11-30 19:11:50.363  4478  4545 E TwinSyncLadder: HOST_STEP step=5 codec=c2.android.avc.encoder hw=false size=400x864@15kbps=700
+Ctrl Codec Ladder: 11-30 19:11:50.441  4498  4546 E TwinSyncLadder: CTRL_DECODER codec=c2.goldfish.h264.decoder hw=true hostEnc=c2.android.avc.encoder
+Total decoded frames over 20.2s: 589 (target >= 300 over >= 20s)
+Ctrl gfxinfo: Total frames rendered: 296
+CHECK A1 STATUS: PASS
+
+================================================================================
+CHECK A2: CORNERS SCREENSHOT CHECK PORTRAIT & LANDSCAPE (ASPECT <= 1%, #18181B BARS)
+================================================================================
+Portrait saved: docs/verification/p10_corner_portrait.png
+Portrait Bars: top=[26 26 29], bot=[24 24 27] (expected [24, 24, 27] #18181B)
+Portrait aspect=2.1667 expected=2.1667 err=0.00%
+Portrait corners: TL_Red=[232   0   2], TR_Green=[ 20 255   9], BL_Blue=[  2   0 242], BR_Yellow=[252 255  12]
+Landscape saved: docs/verification/p10_corner_landscape.png
+Landscape bounds: y=[635,964] x=[3,716] size=714x330 aspect=2.1636 err=0.14%
+Landscape Bars: top=[24 24 27], bot=[24 24 27]
+Landscape corner pixel counts: Red=14594 Green=14596 Blue=14596 Yellow=14774
+CHECK A2 STATUS: PASS
+
+================================================================================
+CHECK A3: TOUCH 5 POINTS + SWIPE + PILL BACK/HOME + 8PX OFFSET PROOF
+================================================================================
+Prompt 8 Constant 8 px Y-Offset Root Cause:
+  In Prompt 8, the screenshot parser latched onto Android status-bar icons at y=14 px instead of the true AspectFitFrame video top edge (1600-1560)/2=20.0 px; 6 px in 720x1600 Ctrl space maps to ~9 px in 1080x2340 Host space.
